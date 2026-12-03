@@ -61,17 +61,17 @@ YOUTUBE_MUSIC_CATEGORY_ID = "10"
 # 〔2026-11-26 使用者決定 D13〕舞蹈名次加權（只影響排程計算的 YouTube 舞蹈／Shorts 名次；videoCount 仍是實測影片數）。
 # 1. 韓文（K-pop）／日文（J-pop）舞曲：排序用影片數 ×1.20，上限 1.20（同時判定韓、日也不疊加）。
 # 2. 季節歌（聖誕、新年、冬季節慶經典）：排序用影片數 ×0.80 溫和降權，且依 App 排名規則預演後，
-#    完整榜單前 15 名最多保留 1 首季節歌；其餘季節歌當日不輸出（不封殺：降權後仍能憑熱度拿下那 1 席）。
+#    完整榜單前 20 名最多保留 1 首季節歌；其餘季節歌當日不輸出（不封殺：降權後仍能憑熱度拿下那 1 席）。
 KJ_DANCE_MULTIPLIER = 1.20
 SEASONAL_DANCE_MULTIPLIER = 0.80
 MAX_SEASONAL_IN_TOP = 1
 # 與 App DanceChartSnapshot.rankedEntries 相同的榜單規則（預演季節歌上限與離線對照用）
-APP_MAX_RANKED_SONGS = 15
+APP_MAX_RANKED_SONGS = 20
 APP_MAX_SONGS_PER_ARTIST = 3
 APP_MIN_DANCE_VIDEOS = 5
 APP_MEASURED_DANCE_SOURCES = (YOUTUBE_SOURCE, YOUTUBE_SHORTS_SOURCE)
-APP_CROSS_PLATFORM_BONUS_PER_SOURCE = 0.04
-APP_MAX_CROSS_PLATFORM_BONUS = 0.16
+APP_CROSS_PLATFORM_BONUS_PER_SOURCE = 0.015
+APP_MAX_CROSS_PLATFORM_BONUS = 0.045
 
 OUT = os.environ.get("FEED_OUT", "feed.json")
 RAW_CACHE_OUT = os.environ.get("RAW_CACHE_OUT", "").strip()
@@ -1402,7 +1402,7 @@ def _app_song_scores(song: dict) -> tuple[bool, float, float]:
 
 
 def app_rank_preview(songs: list[dict], limit: int = APP_MAX_RANKED_SONGS) -> list[tuple[dict, str]]:
-    """預演 App 完整榜單：回傳 [(song, "dance"|"backfill")]，含同演出者最多 3 首（跨兩層）與 15 首上限。"""
+    """預演 App 完整榜單：回傳 [(song, "dance"|"backfill")]，含同演出者最多 3 首（跨兩層）與 20 首上限。"""
     scored = [(song, *_app_song_scores(song)) for song in songs]
     dance_pool = sorted((x for x in scored if x[1]), key=lambda x: (-x[2], -x[3], x[0]["id"]))
     backfill_pool = sorted(
