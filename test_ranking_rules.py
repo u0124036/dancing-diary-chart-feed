@@ -122,20 +122,20 @@ class SeasonalAndLanguageWeightTests(unittest.TestCase):
         # 上限 1.20：37 > 36，熱度明顯較高的西洋曲不被反超
         self.assertEqual(ranks["am:w2"], (1, 37))
 
-    def test_seasonal_cap_keeps_only_hottest_seasonal_in_top_15_and_drops_the_rest_in_top(self):
-        pool = [_entry(f"r{i}", f"Regular {i}", f"Artist {i}") for i in range(16)]
+    def test_seasonal_cap_keeps_only_hottest_seasonal_in_top_20_and_drops_the_rest_in_top(self):
+        pool = [_entry(f"r{i}", f"Regular {i}", f"Artist {i}") for i in range(21)]
         pool += [
             _entry("x1", "All I Want for Christmas Is You", "Mariah Carey"),
             _entry("x2", "Last Christmas", "Wham!"),
             _entry("x3", "Santa Tell Me", "Ariana Grande"),
         ]
-        counts = {f"r{i}": 30 - i for i in range(16)}  # 30..15
+        counts = {f"r{i}": 30 - i for i in range(21)}  # 30..10
         counts.update({"x1": 90, "x2": 80, "x3": 70})
         songs, ranks = self._run(pool, counts)
         top_ids = [s["id"] for s, _ in bf.app_rank_preview(songs)]
-        self.assertEqual(len(top_ids), 15)
+        self.assertEqual(len(top_ids), 20)
         seasonal_in_top = [i for i in top_ids if i in ("am:x1", "am:x2", "am:x3")]
-        # 前 15 名最多 1 首季節歌，且保留熱度最高的那首（不封殺：降權後仍可拿第 1 名）
+        # 前 20 名最多 1 首季節歌，且保留熱度最高的那首（不封殺：降權後仍可拿第 1 名）
         self.assertEqual(seasonal_in_top, ["am:x1"])
         self.assertEqual(top_ids[0], "am:x1")
         self.assertEqual(ranks["am:x1"], (1, 90))
@@ -143,16 +143,16 @@ class SeasonalAndLanguageWeightTests(unittest.TestCase):
         self.assertNotIn("am:x2", ids)
         self.assertNotIn("am:x3", ids)
 
-    def test_seasonal_song_outside_top_15_is_kept_in_feed(self):
-        pool = [_entry(f"r{i}", f"Regular {i}", f"Artist {i}") for i in range(16)]
+    def test_seasonal_song_outside_top_20_is_kept_in_feed(self):
+        pool = [_entry(f"r{i}", f"Regular {i}", f"Artist {i}") for i in range(21)]
         pool += [_entry("x1", "Mistletoe", "Justin Bieber"), _entry("x2", "Santa Tell Me", "Ariana Grande")]
-        counts = {f"r{i}": 60 - i for i in range(16)}
+        counts = {f"r{i}": 60 - i for i in range(21)}
         counts.update({"x1": 20, "x2": 10})
         songs, ranks = self._run(pool, counts)
         ids = {s["id"] for s in songs}
         self.assertIn("am:x1", ids)
         self.assertIn("am:x2", ids)
-        self.assertEqual(ranks["am:x2"], (18, 10))
+        self.assertEqual(ranks["am:x2"], (23, 10))
 
     def test_enforce_seasonal_cap_also_covers_streaming_backfill(self):
         songs = [
@@ -168,6 +168,31 @@ class SeasonalAndLanguageWeightTests(unittest.TestCase):
 class AppRankPreviewTests(unittest.TestCase):
     """App DanceChartSnapshot.rankedEntries 的 Python 預演須與 docs/dance-chart-feed.md 排名規則一致。"""
 
+    def test_cross_source_bonus_lifts_close_scores_and_respects_cap(self):
+        single = _song("single", "Solo", dance_rank=12, video_count=33)
+        multi = _song("multi", "Crew", dance_rank=13, video_count=32, streaming_rank=1)
+        _, score, _ = bf._app_song_scores(multi)
+        self.assertAlmostEqual(score, 100 / (13 ** 0.5) * 1.015)
+        multi["signals"] += [
+            {"kind": "streaming", "source": bf.KR_STREAMING_SOURCE, "rank": 1},
+            {"kind": "streaming", "source": bf.YOUTUBE_POPULAR_SOURCE, "rank": 1},
+            {"kind": "dance", "source": bf.YOUTUBE_SHORTS_SOURCE, "rank": 13, "videoCount": 5},
+        ]
+        self.assertAlmostEqual(bf._app_song_scores(multi)[1], 100 / (13 ** 0.5) * 1.045)
+        self.assertEqual([s["id"] for s, _ in bf.app_rank_preview([single, multi])], ["multi", "single"])
+
+    def test_seasonal_cap_on_twentieth_place_after_backfill(self):
+        dance = [_song(f"d{i}", f"Crew {i}", dance_rank=i, video_count=5) for i in range(1, 19)]
+        first = _song("s1", "Wham!", streaming_rank=1, title="Last Christmas")
+        extra = _song("s2", "Ariana Grande", streaming_rank=2, title="Santa Tell Me")
+        next_song = _song("s3", "Regular Artist", streaming_rank=3, title="Regular Song")
+        songs = dance + [first, extra, next_song]
+
+        kept, removed = bf.enforce_seasonal_cap(songs, {"s1", "s2"})
+        self.assertEqual([s["id"] for s in removed], ["s2"])
+        self.assertEqual([(s["id"], tier) for s, tier in bf.app_rank_preview(kept)[-2:]],
+                         [("s1", "backfill"), ("s3", "backfill")])
+
     def test_streaming_score_uses_two_best_ranked_signals_like_app(self):
         # 複驗反例（x-vchart10）：App 先依名次排序再取前兩筆串流訊號，與寫入順序無關。
         def streaming(sid, title, artist, *ranks):
@@ -177,7 +202,7 @@ class AppRankPreviewTests(unittest.TestCase):
         santa = streaming("season-two", "Santa Tell Me", "Ariana Grande", 100, 50, 1)  # 1/√1 + 1/√50
         last = streaming("season-one", "Last Christmas", "Wham!", 1)  # 1/√1
         regular = streaming("regular", "Regular Song", "Regular Artist", 4)
-        dance = [_song(f"d{i}", f"Crew {i}", dance_rank=i + 1, video_count=5) for i in range(13)]
+        dance = [_song(f"d{i}", f"Crew {i}", dance_rank=i + 1, video_count=5) for i in range(18)]
         preview = bf.app_rank_preview(dance + [last, regular, santa])
         self.assertEqual([s["id"] for s, tier in preview if tier == "backfill"], ["season-two", "season-one"])
         kept, removed = bf.enforce_seasonal_cap(dance + [last, regular, santa], {"season-one", "season-two"})
@@ -196,13 +221,13 @@ class AppRankPreviewTests(unittest.TestCase):
 
     def test_two_tiers_artist_cap_and_limit(self):
         songs = [_song(f"a{i}", "IVE", dance_rank=i + 1, video_count=20) for i in range(4)]
-        songs += [_song(f"b{i}", f"Crew {i}", dance_rank=10 + i, video_count=10) for i in range(14)]
+        songs += [_song(f"b{i}", f"Crew {i}", dance_rank=10 + i, video_count=10) for i in range(18)]
         songs += [_song("low", "Few", dance_rank=40, video_count=4, streaming_rank=1)]  # videoCount < 5：只能遞補
         ids = [s["id"] for s, _ in bf.app_rank_preview(songs)]
-        self.assertEqual(len(ids), 15)
+        self.assertEqual(len(ids), 20)
         self.assertEqual(ids[:3], ["a0", "a1", "a2"])
         self.assertNotIn("a3", ids)  # 同演出者最多 3 首
-        self.assertNotIn("low", ids)  # 第一層已滿 15 首不遞補
+        self.assertNotIn("low", ids)  # 第一層已滿 20 首不遞補
 
     def test_backfill_when_dance_tier_short_and_previous_rank_gain_cap(self):
         songs = [
