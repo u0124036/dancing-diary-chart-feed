@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T09:47:34Z",
+ "updatedAt": "2026-12-15T15:52:44Z",
  "songs": [
   {
    "id": "am:913803072",
@@ -33,16 +33,16 @@
     {
      "kind": "dance",
      "source": "YouTube 舞蹈影片",
-     "rank": 3,
-     "videoCount": 39,
-     "previousRank": 1
+     "rank": 6,
+     "videoCount": 37,
+     "previousRank": 3
     },
     {
      "kind": "dance",
      "source": "YouTube Shorts",
-     "rank": 14,
-     "videoCount": 18,
-     "previousRank": 12
+     "rank": 12,
+     "videoCount": 21,
+     "previousRank": 14
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/3d/d6/3f/3dd63f74-ceba-a540-cb38-7de3f26f3628/KM0002907-_-0829.jpg/600x600bb.jpg"
@@ -96,7 +96,7 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 16
+     "rank": 13
     },
     {
      "kind": "streaming",
@@ -111,16 +111,16 @@
     {
      "kind": "dance",
      "source": "YouTube 舞蹈影片",
-     "rank": 4,
-     "videoCount": 36,
-     "previousRank": 6
+     "rank": 3,
+     "videoCount": 38,
+     "previousRank": 4
     },
     {
      "kind": "dance",
      "source": "YouTube Shorts",
-     "rank": 2,
-     "videoCount": 32,
-     "previousRank": 3
+     "rank": 4,
+     "videoCount": 29,
+     "previousRank": 2
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/600x600bb.jpg"
@@ -152,21 +152,21 @@
     {
      "kind": "streaming",
      "source": "Apple Music 韓國",
-     "rank": 5
+     "rank": 4
     },
     {
      "kind": "dance",
      "source": "YouTube 舞蹈影片",
      "rank": 5,
-     "videoCount": 35,
-     "previousRank": 4
+     "videoCount": 37,
+     "previousRank": 5
     },
     {
      "kind": "dance",
      "source": "YouTube Shorts",
-     "rank": 8,
+     "rank": 9,
      "videoCount": 23,
-     "previousRank": 7
+     "previousRank": 8
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/9c/af/479caf36-9941-3b8e-51f5-98e761463502/888272190403_Cover.jpg/600x600bb.jpg"
@@ -193,7 +193,7 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 12
+     "rank": 14
     },
     {
      "kind": "streaming",
@@ -203,16 +203,16 @@
     {
      "kind": "dance",
      "source": "YouTube 舞蹈影片",
-     "rank": 2,
-     "videoCount": 40,
-     "previousRank": 3
+     "rank": 4,
+     "videoCount": 38,
+     "previousRank": 2
     },
     {
      "kind": "dance",
      "source": "YouTube Shorts",
-     "rank": 3,
-     "videoCount": 32,
-     "previousRank": 2
+     "rank": 5,
+     "videoCount": 28,
+     "previousRank": 3
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/40/bf/b940bf84-9f10-15e6-423f-3cdca2bbdd21/823375411949_Cover.jpg/600x600bb.jpg"
@@ -245,6 +245,52 @@
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/c1/2d/29c12de6-54b4-f549-9d9f-07d8a04221ea/JAY.jpg/100x111bb.jpg"
   },
   {
+   "id": "am:1892154309",
+   "title": "Heavy Serenade",
+   "artist": "NMIXX",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/heavy-serenade/1892154305?i=1892154309"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=Heavy+Serenade+NMIXX+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 5
+    },
+    {
+     "kind": "streaming",
+     "source": "Apple Music 韓國",
+     "rank": 14
+    },
+    {
+     "kind": "dance",
+     "source": "YouTube 舞蹈影片",
+     "rank": 31,
+     "videoCount": 10,
+     "previousRank": 30
+    },
+    {
+     "kind": "dance",
+     "source": "YouTube Shorts",
+     "rank": 33,
+     "videoCount": 5,
+     "previousRank": 32
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/4b/ad/d44bad0b-9d7b-f68c-f6d7-3eca7036036d/8809928958262_Cover.jpg/600x600bb.jpg"
+  },
+  {
    "id": "am:6844928168",
    "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
    "artist": "Sik-K & Lil Moshpit",
@@ -266,7 +312,7 @@
     {
      "kind": "streaming",
      "source": "Apple Music 韓國",
-     "rank": 4
+     "rank": 5
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/83/21/be832168-d1dc-ac85-d20b-74ce7cc30cad/FrontCoverImage_1.jpg/600x600bb.jpg"
@@ -293,56 +339,10 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 5
+     "rank": 6
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:6770401926",
-   "title": "BAD",
-   "artist": "ATEEZ",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/bad/6770401924?i=6770401926"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=BAD+ATEEZ+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 6
-    },
-    {
-     "kind": "streaming",
-     "source": "Apple Music 韓國",
-     "rank": 30
-    },
-    {
-     "kind": "dance",
-     "source": "YouTube 舞蹈影片",
-     "rank": 8,
-     "videoCount": 30,
-     "previousRank": 12
-    },
-    {
-     "kind": "dance",
-     "source": "YouTube Shorts",
-     "rank": 9,
-     "videoCount": 22,
-     "previousRank": 8
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/5e/a0/155ea070-3f0d-84ae-7883-128ecd9ed5bf/196874257944.jpg/600x600bb.jpg"
   },
   {
    "id": "am:6790439171",
@@ -372,103 +372,18 @@
      "kind": "dance",
      "source": "YouTube 舞蹈影片",
      "rank": 19,
-     "videoCount": 22,
-     "previousRank": 14
+     "videoCount": 25,
+     "previousRank": 19
     },
     {
      "kind": "dance",
      "source": "YouTube Shorts",
      "rank": 15,
-     "videoCount": 18,
+     "videoCount": 20,
      "previousRank": 15
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/81/94/e18194eb-9412-8210-b09f-ba6fbf6b5e51/1200214475819.png/600x600bb.jpg"
-  },
-  {
-   "id": "am:1892154309",
-   "title": "Heavy Serenade",
-   "artist": "NMIXX",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/heavy-serenade/1892154305?i=1892154309"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=Heavy+Serenade+NMIXX+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 7
-    },
-    {
-     "kind": "streaming",
-     "source": "Apple Music 韓國",
-     "rank": 17
-    },
-    {
-     "kind": "dance",
-     "source": "YouTube 舞蹈影片",
-     "rank": 30,
-     "videoCount": 10,
-     "previousRank": 32
-    },
-    {
-     "kind": "dance",
-     "source": "YouTube Shorts",
-     "rank": 32,
-     "videoCount": 5
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/4b/ad/d44bad0b-9d7b-f68c-f6d7-3eca7036036d/8809928958262_Cover.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:6781521710",
-   "title": "The Adult I Dreamed Of",
-   "artist": "meomuru",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/the-adult-i-dreamed-of/6781521706?i=6781521710&uo=4"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=The+Adult+I+Dreamed+Of+meomuru+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 韓國",
-     "rank": 7
-    },
-    {
-     "kind": "dance",
-     "source": "YouTube 舞蹈影片",
-     "rank": 32,
-     "videoCount": 9,
-     "previousRank": 36
-    },
-    {
-     "kind": "dance",
-     "source": "YouTube Shorts",
-     "rank": 33,
-     "videoCount": 5
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/26/86/04268661-4972-f0fa-5699-7ce96d9a4e6b/8800362305407.jpg/600x600bb.jpg"
   },
   {
    "id": "am:536115195",
@@ -492,7 +407,7 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 8
+     "rank": 7
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/c1/2d/29c12de6-54b4-f549-9d9f-07d8a04221ea/JAY.jpg/100x111bb.jpg"
@@ -519,8 +434,95 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 56
+     "rank": 63
     },
+    {
+     "kind": "streaming",
+     "source": "Apple Music 韓國",
+     "rank": 7
+    },
+    {
+     "kind": "dance",
+     "source": "YouTube 舞蹈影片",
+     "rank": 25,
+     "videoCount": 16,
+     "previousRank": 21
+    },
+    {
+     "kind": "dance",
+     "source": "YouTube Shorts",
+     "rank": 28,
+     "videoCount": 8,
+     "previousRank": 28
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/df/b7/b3dfb7ba-715f-1f5a-5528-eb82acd5225a/888272191394_Cover.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:6770401926",
+   "title": "BAD",
+   "artist": "ATEEZ",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/bad/6770401924?i=6770401926"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=BAD+ATEEZ+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 8
+    },
+    {
+     "kind": "streaming",
+     "source": "Apple Music 韓國",
+     "rank": 27
+    },
+    {
+     "kind": "dance",
+     "source": "YouTube 舞蹈影片",
+     "rank": 17,
+     "videoCount": 25,
+     "previousRank": 8
+    },
+    {
+     "kind": "dance",
+     "source": "YouTube Shorts",
+     "rank": 14,
+     "videoCount": 20,
+     "previousRank": 9
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/5e/a0/155ea070-3f0d-84ae-7883-128ecd9ed5bf/196874257944.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:6781521710",
+   "title": "The Adult I Dreamed Of",
+   "artist": "meomuru",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/the-adult-i-dreamed-of/6781521706?i=6781521710&uo=4"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=The+Adult+I+Dreamed+Of+meomuru+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
     {
      "kind": "streaming",
      "source": "Apple Music 韓國",
@@ -529,19 +531,19 @@
     {
      "kind": "dance",
      "source": "YouTube 舞蹈影片",
-     "rank": 21,
-     "videoCount": 19,
-     "previousRank": 17
+     "rank": 34,
+     "videoCount": 8,
+     "previousRank": 32
     },
     {
      "kind": "dance",
      "source": "YouTube Shorts",
-     "rank": 28,
-     "videoCount": 9,
-     "previousRank": 27
+     "rank": 34,
+     "videoCount": 5,
+     "previousRank": 33
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/df/b7/b3dfb7ba-715f-1f5a-5528-eb82acd5225a/888272191394_Cover.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/26/86/04268661-4972-f0fa-5699-7ce96d9a4e6b/8800362305407.jpg/600x600bb.jpg"
   },
   {
    "id": "am:535824738",
@@ -592,7 +594,7 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 34
+     "rank": 43
     },
     {
      "kind": "streaming",
@@ -603,20 +605,20 @@
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/5f/47/9b5f4711-dc78-2dea-6721-d06709ea5121/198704992810_Cover.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:1839368232",
-   "title": "太陽與地球",
-   "artist": "盧廣仲",
+   "id": "am:1806248202",
+   "title": "塵埃",
+   "artist": "王菲",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E5%A4%AA%E9%99%BD%E8%88%87%E5%9C%B0%E7%90%83/1839368226?i=1839368232"
+     "url": "https://music.apple.com/tw/album/%E5%A1%B5%E5%9F%83/1806248200?i=1806248202"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E5%A4%AA%E9%99%BD%E8%88%87%E5%9C%B0%E7%90%83+%E7%9B%A7%E5%BB%A3%E4%BB%B2+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=%E5%A1%B5%E5%9F%83+%E7%8E%8B%E8%8F%B2+dance+practice"
     }
    ],
    "credits": [],
@@ -627,7 +629,7 @@
      "rank": 10
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/85/8f/ee858f39-7c88-5390-4061-6f2de8c43279/4711508138732.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/a3/ac/f9a3acd3-252b-e9b6-34a5-02e5f3948b12/704537426028.jpg/600x600bb.jpg"
   },
   {
    "id": "am:1875146815",
@@ -651,7 +653,7 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 31
+     "rank": 33
     },
     {
      "kind": "streaming",
@@ -661,16 +663,16 @@
     {
      "kind": "dance",
      "source": "YouTube 舞蹈影片",
-     "rank": 20,
+     "rank": 22,
      "videoCount": 20,
-     "previousRank": 24
+     "previousRank": 20
     },
     {
      "kind": "dance",
      "source": "YouTube Shorts",
-     "rank": 19,
-     "videoCount": 15,
-     "previousRank": 22
+     "rank": 20,
+     "videoCount": 16,
+     "previousRank": 19
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/b9/fb/78b9fb30-169a-eab0-38e9-8df725f8f2d6/888735954603.png/600x600bb.jpg"
@@ -702,19 +704,87 @@
     {
      "kind": "dance",
      "source": "YouTube 舞蹈影片",
-     "rank": 23,
-     "videoCount": 17,
-     "previousRank": 25
+     "rank": 26,
+     "videoCount": 16,
+     "previousRank": 23
     },
     {
      "kind": "dance",
      "source": "YouTube Shorts",
-     "rank": 20,
+     "rank": 22,
      "videoCount": 14,
-     "previousRank": 24
+     "previousRank": 20
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1764485170",
+   "title": "LOVE ATTACK",
+   "artist": "RESCENE",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/love-attack/1764485168?i=1764485170&uo=4"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=LOVE+ATTACK+RESCENE+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 韓國",
+     "rank": 11
+    },
+    {
+     "kind": "dance",
+     "source": "YouTube 舞蹈影片",
+     "rank": 14,
+     "videoCount": 28,
+     "previousRank": 16
+    },
+    {
+     "kind": "dance",
+     "source": "YouTube Shorts",
+     "rank": 17,
+     "videoCount": 18,
+     "previousRank": 13
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/0b/4c/430b4c8e-3cb8-da27-648f-435ec3b391a6/8804775334160.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1839368232",
+   "title": "太陽與地球",
+   "artist": "盧廣仲",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E5%A4%AA%E9%99%BD%E8%88%87%E5%9C%B0%E7%90%83/1839368226?i=1839368232"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E5%A4%AA%E9%99%BD%E8%88%87%E5%9C%B0%E7%90%83+%E7%9B%A7%E5%BB%A3%E4%BB%B2+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 12
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/85/8f/ee858f39-7c88-5390-4061-6f2de8c43279/4711508138732.jpg/600x600bb.jpg"
   },
   {
    "id": "am:6828335411",
@@ -738,111 +808,24 @@
     {
      "kind": "streaming",
      "source": "Apple Music 韓國",
-     "rank": 11
-    },
-    {
-     "kind": "dance",
-     "source": "YouTube 舞蹈影片",
-     "rank": 1,
-     "videoCount": 41,
-     "previousRank": 2
-    },
-    {
-     "kind": "dance",
-     "source": "YouTube Shorts",
-     "rank": 1,
-     "videoCount": 33,
-     "previousRank": 1
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/df/b7/b3dfb7ba-715f-1f5a-5528-eb82acd5225a/888272191394_Cover.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:1764485170",
-   "title": "LOVE ATTACK",
-   "artist": "RESCENE",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/love-attack/1764485168?i=1764485170"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=LOVE+ATTACK+RESCENE+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 97
-    },
-    {
-     "kind": "streaming",
-     "source": "Apple Music 韓國",
      "rank": 12
     },
     {
      "kind": "dance",
      "source": "YouTube 舞蹈影片",
-     "rank": 16,
-     "videoCount": 25,
-     "previousRank": 15
+     "rank": 1,
+     "videoCount": 46,
+     "previousRank": 1
     },
     {
      "kind": "dance",
      "source": "YouTube Shorts",
-     "rank": 13,
-     "videoCount": 19,
-     "previousRank": 16
+     "rank": 1,
+     "videoCount": 39,
+     "previousRank": 1
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/0b/4c/430b4c8e-3cb8-da27-648f-435ec3b391a6/8804775334160.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:1843518968",
-   "title": "Good Goodbye",
-   "artist": "HWASA",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/good-goodbye/1843518967?i=1843518968"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=Good+Goodbye+HWASA+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 13
-    },
-    {
-     "kind": "dance",
-     "source": "YouTube 舞蹈影片",
-     "rank": 28,
-     "videoCount": 13,
-     "previousRank": 28
-    },
-    {
-     "kind": "dance",
-     "source": "YouTube Shorts",
-     "rank": 25,
-     "videoCount": 10,
-     "previousRank": 25
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/df/b7/b3dfb7ba-715f-1f5a-5528-eb82acd5225a/888272191394_Cover.jpg/600x600bb.jpg"
   },
   {
    "id": "am:6841269752",
@@ -872,20 +855,20 @@
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:1624001324",
-   "title": "稻香",
-   "artist": "周杰倫",
+   "id": "am:1843518968",
+   "title": "Good Goodbye",
+   "artist": "HWASA",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E7%A8%BB%E9%A6%99/1624000713?i=1624001324"
+     "url": "https://music.apple.com/tw/album/good-goodbye/1843518967?i=1843518968"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E7%A8%BB%E9%A6%99+%E5%91%A8%E6%9D%B0%E5%80%AB+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=Good+Goodbye+HWASA+dance+practice"
     }
    ],
    "credits": [],
@@ -893,10 +876,24 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 14
+     "rank": 15
+    },
+    {
+     "kind": "dance",
+     "source": "YouTube 舞蹈影片",
+     "rank": 29,
+     "videoCount": 11,
+     "previousRank": 28
+    },
+    {
+     "kind": "dance",
+     "source": "YouTube Shorts",
+     "rank": 27,
+     "videoCount": 9,
+     "previousRank": 25
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg/600x600bb.jpg"
   },
   {
    "id": "am:1608281417",
@@ -920,7 +917,7 @@
     {
      "kind": "streaming",
      "source": "Apple Music 韓國",
-     "rank": 14
+     "rank": 15
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a1/20/25/a120258f-237f-1e41-f0df-995487a0ecf4/8809856761217.jpg/600x600bb.jpg"
@@ -947,37 +944,10 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 15
+     "rank": 16
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/db/ff/16dbff09-0750-29b0-07b7-3fa44f8a556e/dj.nzqvfsza.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:6844928174",
-   "title": "OK OK OK (feat. ZICO)",
-   "artist": "Sik-K & Lil Moshpit",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/ok-ok-ok-feat-zico/6844928165?i=6844928174&uo=4"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=OK+OK+OK+Sik-K+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 韓國",
-     "rank": 15
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/83/21/be832168-d1dc-ac85-d20b-74ce7cc30cad/FrontCoverImage_1.jpg/600x600bb.jpg"
   },
   {
    "id": "am:942517540",
@@ -1006,16 +976,16 @@
     {
      "kind": "dance",
      "source": "YouTube 舞蹈影片",
-     "rank": 14,
-     "videoCount": 26,
-     "previousRank": 22
+     "rank": 18,
+     "videoCount": 25,
+     "previousRank": 14
     },
     {
      "kind": "dance",
      "source": "YouTube Shorts",
-     "rank": 6,
-     "videoCount": 24,
-     "previousRank": 14
+     "rank": 10,
+     "videoCount": 22,
+     "previousRank": 6
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/ca/fc/0b/cafc0bf0-b560-7b43-2c07-6706625e683f/GOT7-web-cover_itunes.jpg/600x600bb.jpg"
@@ -1048,33 +1018,6 @@
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:1321295662",
-   "title": "如果雨之後",
-   "artist": "周興哲",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E5%A6%82%E6%9E%9C%E9%9B%A8%E4%B9%8B%E5%BE%8C/1321295182?i=1321295662"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E5%A6%82%E6%9E%9C%E9%9B%A8%E4%B9%8B%E5%BE%8C+%E5%91%A8%E8%88%88%E5%93%B2+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 18
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/7f/5c/e97f5cd3-b170-62d8-5695-57054dcafe54/886446853208.jpg/600x600bb.jpg"
-  },
-  {
    "id": "am:1887194026",
    "title": "It's Me",
    "artist": "ILLIT",
@@ -1096,45 +1039,99 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 30
+     "rank": 32
     },
     {
      "kind": "streaming",
      "source": "Apple Music 韓國",
-     "rank": 18
+     "rank": 17
     },
     {
      "kind": "dance",
      "source": "YouTube 舞蹈影片",
-     "rank": 11,
-     "videoCount": 29,
-     "previousRank": 13
+     "rank": 12,
+     "videoCount": 31,
+     "previousRank": 11
     },
     {
      "kind": "dance",
      "source": "YouTube Shorts",
      "rank": 7,
-     "videoCount": 23,
-     "previousRank": 9
+     "videoCount": 25,
+     "previousRank": 7
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/56/04/db5604ab-c7f4-b982-8c76-98ee766ac294/823375069195_Cover.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:1692508528",
-   "title": "海嶼你",
-   "artist": "馬也_Crabbit & Cole先生",
+   "id": "am:1624001324",
+   "title": "稻香",
+   "artist": "周杰倫",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E6%B5%B7%E5%B6%BC%E4%BD%A0/1692508526?i=1692508528"
+     "url": "https://music.apple.com/tw/album/%E7%A8%BB%E9%A6%99/1624000713?i=1624001324"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E6%B5%B7%E5%B6%BC%E4%BD%A0+%E9%A6%AC%E4%B9%9F_Crabbit+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=%E7%A8%BB%E9%A6%99+%E5%91%A8%E6%9D%B0%E5%80%AB+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 18
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg"
+  },
+  {
+   "id": "am:6844928174",
+   "title": "OK OK OK (feat. ZICO)",
+   "artist": "Sik-K & Lil Moshpit",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/ok-ok-ok-feat-zico/6844928165?i=6844928174&uo=4"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=OK+OK+OK+Sik-K+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 韓國",
+     "rank": 18
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/83/21/be832168-d1dc-ac85-d20b-74ce7cc30cad/FrontCoverImage_1.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1321295662",
+   "title": "如果雨之後",
+   "artist": "周興哲",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E5%A6%82%E6%9E%9C%E9%9B%A8%E4%B9%8B%E5%BE%8C/1321295182?i=1321295662"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E5%A6%82%E6%9E%9C%E9%9B%A8%E4%B9%8B%E5%BE%8C+%E5%91%A8%E8%88%88%E5%93%B2+dance+practice"
     }
    ],
    "credits": [],
@@ -1145,7 +1142,7 @@
      "rank": 19
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/45/7d/82/457d82fa-8193-6c46-f01f-28d7adf4cd48/150006421.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/7f/5c/e97f5cd3-b170-62d8-5695-57054dcafe54/886446853208.jpg/600x600bb.jpg"
   },
   {
    "id": "am:1644821665",
@@ -1229,20 +1226,20 @@
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/be/eb/88beebd5-76f0-1845-91ad-6f80764488af/191953587608.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:1820264150",
-   "title": "Golden",
-   "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+   "id": "am:1692508528",
+   "title": "海嶼你",
+   "artist": "馬也_Crabbit & Cole先生",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/golden/1820264137?i=1820264150"
+     "url": "https://music.apple.com/tw/album/%E6%B5%B7%E5%B6%BC%E4%BD%A0/1692508526?i=1692508528"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=Golden+HUNTR%2FX+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=%E6%B5%B7%E5%B6%BC%E4%BD%A0+%E9%A6%AC%E4%B9%9F_Crabbit+dance+practice"
     }
    ],
    "credits": [],
@@ -1251,23 +1248,9 @@
      "kind": "streaming",
      "source": "Apple Music 台灣",
      "rank": 21
-    },
-    {
-     "kind": "dance",
-     "source": "YouTube 舞蹈影片",
-     "rank": 26,
-     "videoCount": 16,
-     "previousRank": 27
-    },
-    {
-     "kind": "dance",
-     "source": "YouTube Shorts",
-     "rank": 24,
-     "videoCount": 10,
-     "previousRank": 28
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/15/42/e1154273-8ecd-5702-e6e6-597f28001681/25UMGIM82363.rgb.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/45/7d/82/457d82fa-8193-6c46-f01f-28d7adf4cd48/150006421.jpg/600x600bb.jpg"
   },
   {
    "id": "am:6766741789",
@@ -1297,20 +1280,20 @@
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/15/30/47153017-00a5-5979-0f4a-9d69c1f77514/cover_KM0024614_1.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:6844465767",
-   "title": "後來的我們",
-   "artist": "A-Lin",
+   "id": "am:6839103265",
+   "title": "K21 Cypher: 饒舌歌",
+   "artist": "蛋堡, 國蛋, Miss Ko 葛仲珊, 李英宏, Leo王, 春艷, 李權哲, PUZZLEMAN, DJ MR. GIN, 陳嫺靜, 趙翊帆 & 方品融",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E5%BE%8C%E4%BE%86%E7%9A%84%E6%88%91%E5%80%91/6844465766?i=6844465767"
+     "url": "https://music.apple.com/tw/album/k21-cypher-%E9%A5%92%E8%88%8C%E6%AD%8C/6839103264?i=6839103265"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E5%BE%8C%E4%BE%86%E7%9A%84%E6%88%91%E5%80%91+A-Lin+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=K21+Cypher%3A+%E9%A5%92%E8%88%8C%E6%AD%8C+%E8%9B%8B%E5%A0%A1+dance+practice"
     }
    ],
    "credits": [],
@@ -1319,14 +1302,9 @@
      "kind": "streaming",
      "source": "Apple Music 台灣",
      "rank": 22
-    },
-    {
-     "kind": "streaming",
-     "source": "YouTube 台灣熱門",
-     "rank": 1
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/fc/d8/98fcd835-5eca-d94b-1fad-af8c241bfbdc/3000.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/a4/8b/7fa48b7f-a005-cb60-ef39-0b40c24db3b1/4712862000918.jpg/600x600bb.jpg"
   },
   {
    "id": "am:6815062086",
@@ -1355,35 +1333,35 @@
     {
      "kind": "dance",
      "source": "YouTube 舞蹈影片",
-     "rank": 18,
-     "videoCount": 23,
-     "previousRank": 19
+     "rank": 20,
+     "videoCount": 24,
+     "previousRank": 18
     },
     {
      "kind": "dance",
      "source": "YouTube Shorts",
-     "rank": 26,
-     "videoCount": 9,
+     "rank": 23,
+     "videoCount": 12,
      "previousRank": 26
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/8b/7c/a78b7c36-7152-5541-6f0f-5f3182eb7bc1/823375408819_Cover.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:1118757877",
-   "title": "告白氣球",
-   "artist": "周杰倫",
+   "id": "am:744963040",
+   "title": "你就不要想起我",
+   "artist": "田馥甄",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E5%91%8A%E7%99%BD%E6%B0%A3%E7%90%83/1118757859?i=1118757877"
+     "url": "https://music.apple.com/tw/album/%E4%BD%A0%E5%B0%B1%E4%B8%8D%E8%A6%81%E6%83%B3%E8%B5%B7%E6%88%91/744962939?i=744963040"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E5%91%8A%E7%99%BD%E6%B0%A3%E7%90%83+%E5%91%A8%E6%9D%B0%E5%80%AB+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=%E4%BD%A0%E5%B0%B1%E4%B8%8D%E8%A6%81%E6%83%B3%E8%B5%B7%E6%88%91+%E7%94%B0%E9%A6%A5%E7%94%84+dance+practice"
     }
    ],
    "credits": [],
@@ -1394,7 +1372,34 @@
      "rank": 23
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/12/31/75/123175fd-d416-da11-ea2f-39a5b113c3f8/dj.zyncqluo.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:6843983101",
+   "title": "捂著心跳",
+   "artist": "Sabrina 胡恂舞",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E6%8D%82%E8%91%97%E5%BF%83%E8%B7%B3/6843982858?i=6843983101&uo=4"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E6%8D%82%E8%91%97%E5%BF%83%E8%B7%B3+Sabrina+%E8%83%A1%E6%81%82%E8%88%9E+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "YouTube 台灣熱門",
+     "rank": 5
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/a8/97/a8a89767-b481-34fa-b301-16515d27a32b/26UM1IM56385.rgb.jpg/600x600bb.jpg"
   },
   {
    "id": "am:6838219658",
@@ -1418,7 +1423,7 @@
     {
      "kind": "streaming",
      "source": "YouTube 台灣熱門",
-     "rank": 5
+     "rank": 7
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1e/69/1d1e699f-c58d-8779-e4c1-08340c568645/196875007678.jpg/600x600bb.jpg"
@@ -1445,7 +1450,7 @@
     {
      "kind": "streaming",
      "source": "YouTube 台灣熱門",
-     "rank": 14
+     "rank": 10
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/de/24/c1de24e1-45dd-647c-c25b-caae201528c5/4711548172666.png/600x600bb.jpg"
@@ -1472,26 +1477,26 @@
     {
      "kind": "streaming",
      "source": "YouTube 台灣熱門",
-     "rank": 17
+     "rank": 16
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/49/4c/64494cca-8338-c4d2-7225-951b8d183cd3/cover.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:6836350827",
-   "title": "我以為我們會結婚",
-   "artist": "DIOR 大穎 & 郭家瑋",
+   "id": "am:6843879056",
+   "title": "忘了吧",
+   "artist": "唐儷 & 柯俊傑",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E6%88%91%E4%BB%A5%E7%82%BA%E6%88%91%E5%80%91%E6%9C%83%E7%B5%90%E5%A9%9A/6836350825?i=6836350827&uo=4"
+     "url": "https://music.apple.com/tw/album/%E5%BF%98%E4%BA%86%E5%90%A7/6843879053?i=6843879056&uo=4"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E6%88%91%E4%BB%A5%E7%82%BA%E6%88%91%E5%80%91%E6%9C%83%E7%B5%90%E5%A9%9A+DIOR+%E5%A4%A7%E7%A9%8E+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=%E5%BF%98%E4%BA%86%E5%90%A7+%E5%94%90%E5%84%B7+dance+practice"
     }
    ],
    "credits": [],
@@ -1499,10 +1504,10 @@
     {
      "kind": "streaming",
      "source": "YouTube 台灣熱門",
-     "rank": 19
+     "rank": 21
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/88/a6/1b88a6c8-5559-77ac-8724-3a0939e31a0c/4711499360129.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/e7/16/29e7167b-103f-e7fc-8f7e-7ca300733381/4713833124558.jpg/600x600bb.jpg"
   },
   {
    "id": "am:6833405355",
@@ -1526,26 +1531,26 @@
     {
      "kind": "streaming",
      "source": "YouTube 台灣熱門",
-     "rank": 21
+     "rank": 22
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/99/b6/6799b619-34ff-c9cd-cfb9-9351370338d8/196874978719.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:6843983101",
-   "title": "捂著心跳",
-   "artist": "Sabrina 胡恂舞",
+   "id": "am:6838192558",
+   "title": "失戀一萬次",
+   "artist": "韋禮安",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E6%8D%82%E8%91%97%E5%BF%83%E8%B7%B3/6843982858?i=6843983101&uo=4"
+     "url": "https://music.apple.com/tw/album/%E5%A4%B1%E6%88%80%E4%B8%80%E8%90%AC%E6%AC%A1/6838192402?i=6838192558&uo=4"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E6%8D%82%E8%91%97%E5%BF%83%E8%B7%B3+Sabrina+%E8%83%A1%E6%81%82%E8%88%9E+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=%E5%A4%B1%E6%88%80%E4%B8%80%E8%90%AC%E6%AC%A1+%E9%9F%8B%E7%A6%AE%E5%AE%89+dance+practice"
     }
    ],
    "credits": [],
@@ -1553,10 +1558,37 @@
     {
      "kind": "streaming",
      "source": "YouTube 台灣熱門",
-     "rank": 22
+     "rank": 24
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/a8/97/a8a89767-b481-34fa-b301-16515d27a32b/26UM1IM56385.rgb.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/7d/7b/f27d7b82-0d9d-bc8c-0d6f-ee151472d067/196875016984.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:6836350827",
+   "title": "我以為我們會結婚",
+   "artist": "DIOR 大穎 & 郭家瑋",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E6%88%91%E4%BB%A5%E7%82%BA%E6%88%91%E5%80%91%E6%9C%83%E7%B5%90%E5%A9%9A/6836350825?i=6836350827&uo=4"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E6%88%91%E4%BB%A5%E7%82%BA%E6%88%91%E5%80%91%E6%9C%83%E7%B5%90%E5%A9%9A+DIOR+%E5%A4%A7%E7%A9%8E+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "YouTube 台灣熱門",
+     "rank": 25
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/88/a6/1b88a6c8-5559-77ac-8724-3a0939e31a0c/4711499360129.jpg/600x600bb.jpg"
   },
   {
    "id": "am:1854813611",
@@ -1580,7 +1612,7 @@
     {
      "kind": "streaming",
      "source": "YouTube 台灣熱門",
-     "rank": 23
+     "rank": 28
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/b2/00/f4b200e4-d9ab-bed6-7ab6-b13af8ae2e7a/4715202201433.jpg/600x600bb.jpg"
@@ -1607,99 +1639,53 @@
     {
      "kind": "streaming",
      "source": "YouTube 台灣熱門",
-     "rank": 27
+     "rank": 29
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/82/88/23/8288233c-c9cf-614a-f3b5-829421b8952e/3000.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:6843879056",
-   "title": "忘了吧",
-   "artist": "唐儷 & 柯俊傑",
+   "id": "am:1751254745",
+   "title": "사랑은 왜 해",
+   "artist": "Choi Jeongcheol",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E5%BF%98%E4%BA%86%E5%90%A7/6843879053?i=6843879056&uo=4"
+     "url": "https://music.apple.com/tw/album/%EC%82%AC%EB%9E%91%EC%9D%80-%EC%99%9C-%ED%95%B4/1751254743?i=1751254745&uo=4"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E5%BF%98%E4%BA%86%E5%90%A7+%E5%94%90%E5%84%B7+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=%EC%82%AC%EB%9E%91%EC%9D%80+%EC%99%9C+%ED%95%B4+Choi+Jeongcheol+dance+practice"
     }
    ],
    "credits": [],
    "signals": [
-    {
-     "kind": "streaming",
-     "source": "YouTube 台灣熱門",
-     "rank": 29
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/e7/16/29e7167b-103f-e7fc-8f7e-7ca300733381/4713833124558.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:585972803",
-   "title": "All I Want for Christmas Is You",
-   "artist": "Mariah Carey",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=All+I+Want+for+Christmas+Is+You+Mariah+Carey+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 78
-    },
     {
      "kind": "streaming",
      "source": "Apple Music 韓國",
      "rank": 23
-    },
-    {
-     "kind": "dance",
-     "source": "YouTube 舞蹈影片",
-     "rank": 35,
-     "videoCount": 7,
-     "previousRank": 33
-    },
-    {
-     "kind": "dance",
-     "source": "YouTube Shorts",
-     "rank": 34,
-     "videoCount": 6,
-     "previousRank": 32
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/df/9e/9edf9ef0-d932-36f2-9e49-d7ec24788769/8809527316081_cover.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:1861431711",
-   "title": "幸福在歌唱 (電影《陽光女子合唱團》幸福版主題曲)",
-   "artist": "A-Lin",
+   "id": "am:6812635397",
+   "title": "要去什麼地方",
+   "artist": "田馥甄",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E5%B9%B8%E7%A6%8F%E5%9C%A8%E6%AD%8C%E5%94%B1-%E9%9B%BB%E5%BD%B1-%E9%99%BD%E5%85%89%E5%A5%B3%E5%AD%90%E5%90%88%E5%94%B1%E5%9C%98-%E5%B9%B8%E7%A6%8F%E7%89%88%E4%B8%BB%E9%A1%8C%E6%9B%B2/1861431707?i=1861431711"
+     "url": "https://music.apple.com/tw/album/%E8%A6%81%E5%8E%BB%E4%BB%80%E9%BA%BC%E5%9C%B0%E6%96%B9/6812635395?i=6812635397"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E5%B9%B8%E7%A6%8F%E5%9C%A8%E6%AD%8C%E5%94%B1+A-Lin+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=%E8%A6%81%E5%8E%BB%E4%BB%80%E9%BA%BC%E5%9C%B0%E6%96%B9+%E7%94%B0%E9%A6%A5%E7%94%84+dance+practice"
     }
    ],
    "credits": [],
@@ -1710,7 +1696,7 @@
      "rank": 24
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/71/8c/9b/718c9ba2-9e3f-267d-4f31-c779ca95f0ad/196873949567.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/49/4c/64494cca-8338-c4d2-7225-951b8d183cd3/cover.jpg/600x600bb.jpg"
   },
   {
    "id": "am:6779521286",
@@ -1739,14 +1725,14 @@
     {
      "kind": "dance",
      "source": "YouTube 舞蹈影片",
-     "rank": 27,
-     "videoCount": 15,
-     "previousRank": 21
+     "rank": 21,
+     "videoCount": 20,
+     "previousRank": 27
     },
     {
      "kind": "dance",
      "source": "YouTube Shorts",
-     "rank": 23,
+     "rank": 24,
      "videoCount": 11,
      "previousRank": 23
     }
@@ -1754,20 +1740,20 @@
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/a4/c1/00a4c1fb-c2c9-83c9-af2e-44cb5da80bc4/888735956140.png/600x600bb.jpg"
   },
   {
-   "id": "am:744963040",
-   "title": "你就不要想起我",
-   "artist": "田馥甄",
+   "id": "am:6844427556",
+   "title": "嗯",
+   "artist": "王菲",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E4%BD%A0%E5%B0%B1%E4%B8%8D%E8%A6%81%E6%83%B3%E8%B5%B7%E6%88%91/744962939?i=744963040"
+     "url": "https://music.apple.com/tw/album/%E5%97%AF/6844427279?i=6844427556"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E4%BD%A0%E5%B0%B1%E4%B8%8D%E8%A6%81%E6%83%B3%E8%B5%B7%E6%88%91+%E7%94%B0%E9%A6%A5%E7%94%84+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=%E5%97%AF+%E7%8E%8B%E8%8F%B2+dance+practice"
     }
    ],
    "credits": [],
@@ -1778,50 +1764,69 @@
      "rank": 25
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/12/31/75/123175fd-d416-da11-ea2f-39a5b113c3f8/dj.zyncqluo.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/07/00/2707001b-1bec-47b9-8153-ce1b2beabb4c/26UM1IM55323.rgb.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:1751254745",
-   "title": "사랑은 왜 해",
-   "artist": "Choi Jeongcheol",
+   "id": "am:585972803",
+   "title": "All I Want for Christmas Is You",
+   "artist": "Mariah Carey",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%EC%82%AC%EB%9E%91%EC%9D%80-%EC%99%9C-%ED%95%B4/1751254743?i=1751254745&uo=4"
+     "url": "https://music.apple.com/tw/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%EC%82%AC%EB%9E%91%EC%9D%80+%EC%99%9C+%ED%95%B4+Choi+Jeongcheol+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=All+I+Want+for+Christmas+Is+You+Mariah+Carey+dance+practice"
     }
    ],
    "credits": [],
    "signals": [
     {
      "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 87
+    },
+    {
+     "kind": "streaming",
      "source": "Apple Music 韓國",
      "rank": 25
+    },
+    {
+     "kind": "dance",
+     "source": "YouTube 舞蹈影片",
+     "rank": 35,
+     "videoCount": 10,
+     "previousRank": 35
+    },
+    {
+     "kind": "dance",
+     "source": "YouTube Shorts",
+     "rank": 32,
+     "videoCount": 8,
+     "previousRank": 34
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/df/9e/9edf9ef0-d932-36f2-9e49-d7ec24788769/8809527316081_cover.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:6812635397",
-   "title": "要去什麼地方",
-   "artist": "田馥甄",
+   "id": "am:1118757877",
+   "title": "告白氣球",
+   "artist": "周杰倫",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E8%A6%81%E5%8E%BB%E4%BB%80%E9%BA%BC%E5%9C%B0%E6%96%B9/6812635395?i=6812635397"
+     "url": "https://music.apple.com/tw/album/%E5%91%8A%E7%99%BD%E6%B0%A3%E7%90%83/1118757859?i=1118757877"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E8%A6%81%E5%8E%BB%E4%BB%80%E9%BA%BC%E5%9C%B0%E6%96%B9+%E7%94%B0%E9%A6%A5%E7%94%84+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=%E5%91%8A%E7%99%BD%E6%B0%A3%E7%90%83+%E5%91%A8%E6%9D%B0%E5%80%AB+dance+practice"
     }
    ],
    "credits": [],
@@ -1832,7 +1837,7 @@
      "rank": 26
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/49/4c/64494cca-8338-c4d2-7225-951b8d183cd3/cover.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/600x600bb.jpg"
   },
   {
    "id": "am:1893599773",
@@ -1866,35 +1871,35 @@
     {
      "kind": "dance",
      "source": "YouTube 舞蹈影片",
-     "rank": 6,
-     "videoCount": 34,
-     "previousRank": 5
+     "rank": 2,
+     "videoCount": 38,
+     "previousRank": 6
     },
     {
      "kind": "dance",
      "source": "YouTube Shorts",
-     "rank": 11,
-     "videoCount": 22,
-     "previousRank": 10
+     "rank": 8,
+     "videoCount": 23,
+     "previousRank": 11
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/00/1d/e6/001de64e-c2f1-fd4b-3604-3d2e16641968/888735955211.png/600x600bb.jpg"
   },
   {
-   "id": "am:6839103265",
-   "title": "K21 Cypher: 饒舌歌",
-   "artist": "蛋堡, 國蛋, Miss Ko 葛仲珊, 李英宏, Leo王, 春艷, 李權哲, PUZZLEMAN, DJ MR. GIN, 陳嫺靜, 趙翊帆 & 方品融",
+   "id": "am:6844465767",
+   "title": "後來的我們",
+   "artist": "A-Lin",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/k21-cypher-%E9%A5%92%E8%88%8C%E6%AD%8C/6839103264?i=6839103265"
+     "url": "https://music.apple.com/tw/album/%E5%BE%8C%E4%BE%86%E7%9A%84%E6%88%91%E5%80%91/6844465766?i=6844465767"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=K21+Cypher%3A+%E9%A5%92%E8%88%8C%E6%AD%8C+%E8%9B%8B%E5%A0%A1+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=%E5%BE%8C%E4%BE%86%E7%9A%84%E6%88%91%E5%80%91+A-Lin+dance+practice"
     }
    ],
    "credits": [],
@@ -1903,36 +1908,14 @@
      "kind": "streaming",
      "source": "Apple Music 台灣",
      "rank": 27
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/a4/8b/7fa48b7f-a005-cb60-ef39-0b40c24db3b1/4712862000918.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:1453379466",
-   "title": "Rose (feat. Skinny Brown & Homeboy)",
-   "artist": "Young B",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/rose-feat-skinny-brown-homeboy/1453379457?i=1453379466&uo=4"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=Rose+Young+B+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
+    },
     {
      "kind": "streaming",
-     "source": "Apple Music 韓國",
-     "rank": 27
+     "source": "YouTube 台灣熱門",
+     "rank": 1
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/31/fb/ea/31fbea99-3de5-5acd-f869-b125ff1d6509/cover-_NEW.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/fc/d8/98fcd835-5eca-d94b-1fad-af8c241bfbdc/3000.jpg/600x600bb.jpg"
   },
   {
    "id": "am:1443352465",
@@ -1962,6 +1945,74 @@
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/cb/d6/27cbd6b4-c991-cd95-49e3-b6019462ff97/00602517338845.rgb.jpg/100x91bb.jpg"
   },
   {
+   "id": "am:1717383449",
+   "title": "When I stop thinking",
+   "artist": "Choi Yu Ree",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/when-i-stop-thinking/1717383448?i=1717383449&uo=4"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=When+I+stop+thinking+Choi+Yu+Ree+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 韓國",
+     "rank": 28
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/32/97/bc/3297bccf-d292-f9de-04ef-58d346cde6cf/191953315522.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1820264150",
+   "title": "Golden",
+   "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/golden/1820264137?i=1820264150"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=Golden+HUNTR%2FX+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 29
+    },
+    {
+     "kind": "dance",
+     "source": "YouTube 舞蹈影片",
+     "rank": 27,
+     "videoCount": 13,
+     "previousRank": 26
+    },
+    {
+     "kind": "dance",
+     "source": "YouTube Shorts",
+     "rank": 29,
+     "videoCount": 8,
+     "previousRank": 24
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/15/42/e1154273-8ecd-5702-e6e6-597f28001681/25UMGIM82363.rgb.jpg/600x600bb.jpg"
+  },
+  {
    "id": "am:6795782855",
    "title": "SUN KISS",
    "artist": "TUIDE",
@@ -1983,21 +2034,21 @@
     {
      "kind": "streaming",
      "source": "Apple Music 韓國",
-     "rank": 28
+     "rank": 29
     },
     {
      "kind": "dance",
      "source": "YouTube 舞蹈影片",
      "rank": 7,
-     "videoCount": 34,
-     "previousRank": 10
+     "videoCount": 35,
+     "previousRank": 7
     },
     {
      "kind": "dance",
      "source": "YouTube Shorts",
-     "rank": 4,
-     "videoCount": 30,
-     "previousRank": 5
+     "rank": 3,
+     "videoCount": 32,
+     "previousRank": 4
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/a0/02/f2a00270-a846-b0aa-65b3-91bc94442e10/823375310600_Cover.jpg/600x600bb.jpg"
@@ -2024,166 +2075,17 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 29
+     "rank": 30
     },
     {
      "kind": "dance",
      "source": "YouTube 舞蹈影片",
-     "rank": 34,
-     "videoCount": 8,
+     "rank": 32,
+     "videoCount": 10,
      "previousRank": 34
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/73/08/1a/73081a96-0f7c-b5f8-2757-5c17fb714323/12UMGIM31899.rgb.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:1733432325",
-   "title": "Forever Has Always Been",
-   "artist": "Redoor",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/forever-has-always-been/1733432313?i=1733432325&uo=4"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=Forever+Has+Always+Been+Redoor+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 韓國",
-     "rank": 29
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a1/4d/ec/a14dec1c-aacc-3c49-fa83-300f25f2cab0/8809764938435_Cover.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:1717383449",
-   "title": "When I stop thinking",
-   "artist": "Choi Yu Ree",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/when-i-stop-thinking/1717383448?i=1717383449&uo=4"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=When+I+stop+thinking+Choi+Yu+Ree+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 韓國",
-     "rank": 31
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/32/97/bc/3297bccf-d292-f9de-04ef-58d346cde6cf/191953315522.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:905226305",
-   "title": "我懷念的",
-   "artist": "孫燕姿",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E6%88%91%E6%87%B7%E5%BF%B5%E7%9A%84/905226289?i=905226305"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E6%88%91%E6%87%B7%E5%BF%B5%E7%9A%84+%E5%AD%AB%E7%87%95%E5%A7%BF+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 32
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/39/8e/7d/398e7d64-1877-03ab-17cb-460943429bc0/825646246939.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:1242155573",
-   "title": "1:05",
-   "artist": "The Black Skirts",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/1-05/1242154383?i=1242155573&uo=4"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=1%3A05+The+Black+Skirts+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 韓國",
-     "rank": 32
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/be/ce/5c/bece5cff-2caf-6d8a-9c21-3035537d2a4d/Album_cover_1400X1400.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:6763656876",
-   "title": "hate that i made you love me",
-   "artist": "Ariana Grande",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/hate-that-i-made-you-love-me/1895420989?i=6763656876"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=hate+that+i+made+you+love+me+Ariana+Grande+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 33
-    },
-    {
-     "kind": "dance",
-     "source": "YouTube 舞蹈影片",
-     "rank": 31,
-     "videoCount": 11,
-     "previousRank": 31
-    },
-    {
-     "kind": "dance",
-     "source": "YouTube Shorts",
-     "rank": 29,
-     "videoCount": 10,
-     "previousRank": 29
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/e6/82/7ee682bd-1b17-6adc-be63-b5af1bdff369/26UMGIM51126.rgb.jpg/600x600bb.jpg"
   },
   {
    "id": "am:1734500896",
@@ -2207,29 +2109,83 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 50
+     "rank": 53
     },
     {
      "kind": "streaming",
      "source": "Apple Music 韓國",
-     "rank": 33
+     "rank": 30
     },
     {
      "kind": "dance",
      "source": "YouTube 舞蹈影片",
-     "rank": 24,
-     "videoCount": 17,
-     "previousRank": 26
+     "rank": 23,
+     "videoCount": 19,
+     "previousRank": 24
     },
     {
      "kind": "dance",
      "source": "YouTube Shorts",
      "rank": 21,
-     "videoCount": 13,
+     "videoCount": 15,
      "previousRank": 21
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3e/49/1e/3e491e43-4961-21ab-2abe-37fb1c0feb40/196922879227_Cover.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1861431711",
+   "title": "幸福在歌唱 (電影《陽光女子合唱團》幸福版主題曲)",
+   "artist": "A-Lin",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E5%B9%B8%E7%A6%8F%E5%9C%A8%E6%AD%8C%E5%94%B1-%E9%9B%BB%E5%BD%B1-%E9%99%BD%E5%85%89%E5%A5%B3%E5%AD%90%E5%90%88%E5%94%B1%E5%9C%98-%E5%B9%B8%E7%A6%8F%E7%89%88%E4%B8%BB%E9%A1%8C%E6%9B%B2/1861431707?i=1861431711"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E5%B9%B8%E7%A6%8F%E5%9C%A8%E6%AD%8C%E5%94%B1+A-Lin+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 31
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/71/8c/9b/718c9ba2-9e3f-267d-4f31-c779ca95f0ad/196873949567.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1453379466",
+   "title": "Rose (feat. Skinny Brown & Homeboy)",
+   "artist": "Young B",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/rose-feat-skinny-brown-homeboy/1453379457?i=1453379466&uo=4"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=Rose+Young+B+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 韓國",
+     "rank": 31
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/31/fb/ea/31fbea99-3de5-5acd-f869-b125ff1d6509/cover-_NEW.jpg/600x600bb.jpg"
   },
   {
    "id": "am:1868617347",
@@ -2253,40 +2209,135 @@
     {
      "kind": "streaming",
      "source": "Apple Music 韓國",
-     "rank": 34
+     "rank": 32
     },
     {
      "kind": "dance",
      "source": "YouTube 舞蹈影片",
-     "rank": 13,
-     "videoCount": 28,
-     "previousRank": 7
+     "rank": 11,
+     "videoCount": 32,
+     "previousRank": 13
     },
     {
      "kind": "dance",
      "source": "YouTube Shorts",
-     "rank": 18,
-     "videoCount": 15,
+     "rank": 16,
+     "videoCount": 18,
      "previousRank": 18
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/43/f5/1b43f5d0-0a3b-d1e1-bc0a-e572e92e0455/199806885123.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:1462400556",
-   "title": "慢冷",
-   "artist": "梁靜茹",
+   "id": "am:1733432325",
+   "title": "Forever Has Always Been",
+   "artist": "Redoor",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E6%85%A2%E5%86%B7/1462400552?i=1462400556"
+     "url": "https://music.apple.com/tw/album/forever-has-always-been/1733432313?i=1733432325&uo=4"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E6%85%A2%E5%86%B7+%E6%A2%81%E9%9D%9C%E8%8C%B9+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=Forever+Has+Always+Been+Redoor+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 韓國",
+     "rank": 33
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a1/4d/ec/a14dec1c-aacc-3c49-fa83-300f25f2cab0/8809764938435_Cover.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:6763656876",
+   "title": "hate that i made you love me",
+   "artist": "Ariana Grande",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/hate-that-i-made-you-love-me/1895420989?i=6763656876"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=hate+that+i+made+you+love+me+Ariana+Grande+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 34
+    },
+    {
+     "kind": "dance",
+     "source": "YouTube 舞蹈影片",
+     "rank": 33,
+     "videoCount": 10,
+     "previousRank": 31
+    },
+    {
+     "kind": "dance",
+     "source": "YouTube Shorts",
+     "rank": 31,
+     "videoCount": 7,
+     "previousRank": 29
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/e6/82/7ee682bd-1b17-6adc-be63-b5af1bdff369/26UMGIM51126.rgb.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1242155573",
+   "title": "1:05",
+   "artist": "The Black Skirts",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/1-05/1242154383?i=1242155573&uo=4"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=1%3A05+The+Black+Skirts+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 韓國",
+     "rank": 34
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/be/ce/5c/bece5cff-2caf-6d8a-9c21-3035537d2a4d/Album_cover_1400X1400.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:6844427557",
+   "title": "嘿",
+   "artist": "王菲",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E5%98%BF/6844427279?i=6844427557"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E5%98%BF+%E7%8E%8B%E8%8F%B2+dance+practice"
     }
    ],
    "credits": [],
@@ -2297,7 +2348,7 @@
      "rank": 35
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5a/0d/15/5a0d150d-124a-ed96-abaa-98f57e733938/19UMGIM39997.rgb.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/07/00/2707001b-1bec-47b9-8153-ce1b2beabb4c/26UM1IM55323.rgb.jpg/600x600bb.jpg"
   },
   {
    "id": "am:1703196825",
@@ -2327,20 +2378,20 @@
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c2/ef/87/c2ef8779-f3bb-5a1c-ef6f-c27185e62446/8809936067307.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:6780772534",
-   "title": "沒有人像我一樣 (影集《欠妳的那場婚禮》主題曲)",
-   "artist": "宇宙人",
+   "id": "am:905226305",
+   "title": "我懷念的",
+   "artist": "孫燕姿",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E6%B2%92%E6%9C%89%E4%BA%BA%E5%83%8F%E6%88%91%E4%B8%80%E6%A8%A3-%E5%BD%B1%E9%9B%86-%E6%AC%A0%E5%A6%B3%E7%9A%84%E9%82%A3%E5%A0%B4%E5%A9%9A%E7%A6%AE-%E4%B8%BB%E9%A1%8C%E6%9B%B2/6780772532?i=6780772534"
+     "url": "https://music.apple.com/tw/album/%E6%88%91%E6%87%B7%E5%BF%B5%E7%9A%84/905226289?i=905226305"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E6%B2%92%E6%9C%89%E4%BA%BA%E5%83%8F%E6%88%91%E4%B8%80%E6%A8%A3+%E5%AE%87%E5%AE%99%E4%BA%BA+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=%E6%88%91%E6%87%B7%E5%BF%B5%E7%9A%84+%E5%AD%AB%E7%87%95%E5%A7%BF+dance+practice"
     }
    ],
    "credits": [],
@@ -2351,7 +2402,7 @@
      "rank": 36
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/96/4a/7e/964a7eeb-a490-c146-2776-6fb3de4eab5c/1.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/39/8e/7d/398e7d64-1877-03ab-17cb-460943429bc0/825646246939.jpg/600x600bb.jpg"
   },
   {
    "id": "am:6841269755",
@@ -2381,20 +2432,20 @@
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:6835774365",
-   "title": "聲音的隱喻",
-   "artist": "徐佳瑩",
+   "id": "am:6837211884",
+   "title": "不情之請",
+   "artist": "張惠妹",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E8%81%B2%E9%9F%B3%E7%9A%84%E9%9A%B1%E5%96%BB/6835774178?i=6835774365"
+     "url": "https://music.apple.com/tw/album/%E4%B8%8D%E6%83%85%E4%B9%8B%E8%AB%8B/6837211876?i=6837211884"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E8%81%B2%E9%9F%B3%E7%9A%84%E9%9A%B1%E5%96%BB+%E5%BE%90%E4%BD%B3%E7%91%A9+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=%E4%B8%8D%E6%83%85%E4%B9%8B%E8%AB%8B+%E5%BC%B5%E6%83%A0%E5%A6%B9+dance+practice"
     }
    ],
    "credits": [],
@@ -2403,14 +2454,9 @@
      "kind": "streaming",
      "source": "Apple Music 台灣",
      "rank": 37
-    },
-    {
-     "kind": "streaming",
-     "source": "YouTube 台灣熱門",
-     "rank": 13
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/38/e9/5138e99a-5a56-3c55-4304-29fde4a47dff/4711720353227.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/4a/2e/5c4a2ec2-520f-a6b4-dc4f-cad6be6ff33c/26UM1IM47798.rgb.jpg/600x600bb.jpg"
   },
   {
    "id": "am:1828393595",
@@ -2440,20 +2486,20 @@
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c8/a4/c6/c8a4c64f-89b3-9ef2-473f-4ad423a03c5b/887928030421.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:6769327013",
-   "title": "玻璃",
-   "artist": "Gareth.T",
+   "id": "am:1462400556",
+   "title": "慢冷",
+   "artist": "梁靜茹",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E7%8E%BB%E7%92%83/6769327003?i=6769327013"
+     "url": "https://music.apple.com/tw/album/%E6%85%A2%E5%86%B7/1462400552?i=1462400556"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E7%8E%BB%E7%92%83+Gareth.T+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=%E6%85%A2%E5%86%B7+%E6%A2%81%E9%9D%9C%E8%8C%B9+dance+practice"
     }
    ],
    "credits": [],
@@ -2464,23 +2510,23 @@
      "rank": 38
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/1a/be/1c1abe3a-2eb6-216c-9040-797bb98464d1/827568024145.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5a/0d/15/5a0d150d-124a-ed96-abaa-98f57e733938/19UMGIM39997.rgb.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:202117984",
-   "title": "Last Christmas (Single Version)",
-   "artist": "Wham!",
+   "id": "am:1822439986",
+   "title": "Deja Vu",
+   "artist": "RESCENE",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/last-christmas-single-version/202117886?i=202117984&uo=4"
+     "url": "https://music.apple.com/tw/album/deja-vu/1822439985?i=1822439986&uo=4"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=Last+Christmas+Wham%21+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=Deja+Vu+RESCENE+dance+practice"
     }
    ],
    "credits": [],
@@ -2489,23 +2535,77 @@
      "kind": "streaming",
      "source": "Apple Music 韓國",
      "rank": 38
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/4e/e4/e34ee4d9-47a3-8b51-b6cc-4d991508f0b5/cover_KM0023041_1.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1834199249",
+   "title": "連名帶姓",
+   "artist": "張惠妹",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E9%80%A3%E5%90%8D%E5%B8%B6%E5%A7%93/1834198554?i=1834199249"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E9%80%A3%E5%90%8D%E5%B8%B6%E5%A7%93+%E5%BC%B5%E6%83%A0%E5%A6%B9+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 39
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/ea/32/4aea3283-2bcf-c075-ad2d-c48bf6e19dcd/cover.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1744448416",
+   "title": "How Sweet",
+   "artist": "NewJeans",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/how-sweet/1744448415?i=1744448416&uo=4"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=How+Sweet+NewJeans+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 韓國",
+     "rank": 39
     },
     {
      "kind": "dance",
      "source": "YouTube 舞蹈影片",
-     "rank": 29,
-     "videoCount": 15,
-     "previousRank": 30
+     "rank": 24,
+     "videoCount": 17,
+     "previousRank": 25
     },
     {
      "kind": "dance",
      "source": "YouTube Shorts",
      "rank": 30,
-     "videoCount": 11,
-     "previousRank": 30
+     "videoCount": 7,
+     "previousRank": 27
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/68/ca/bf68ca64-4acd-543f-bc78-455f11f06105/196922889738_Cover.jpg/600x600bb.jpg"
   },
   {
    "id": "am:536009642",
@@ -2529,64 +2629,10 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 39
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9e/35/ad/9e35ad1e-749e-75b6-0539-1e80cea1817b/JAY11.jpg/100x109bb.jpg"
-  },
-  {
-   "id": "am:1543850904",
-   "title": "거리에서",
-   "artist": "成始璄",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%EA%B1%B0%EB%A6%AC%EC%97%90%EC%84%9C/1543850903?i=1543850904&uo=4"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%EA%B1%B0%EB%A6%AC%EC%97%90%EC%84%9C+%E6%88%90%E5%A7%8B%E7%92%84+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 韓國",
-     "rank": 39
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/21/7c/88/217c88ed-80bf-adfa-7cdf-a5c219daf9f7/8809784722939.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:1497822969",
-   "title": "離開我的依賴",
-   "artist": "王艷薇",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E9%9B%A2%E9%96%8B%E6%88%91%E7%9A%84%E4%BE%9D%E8%B3%B4/1497822968?i=1497822969"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E9%9B%A2%E9%96%8B%E6%88%91%E7%9A%84%E4%BE%9D%E8%B3%B4+%E7%8E%8B%E8%89%B7%E8%96%87+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
      "rank": 40
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/90/11/bf/9011bf46-ff67-d9a7-13be-db630b8804e5/4710679451862_cover.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9e/35/ad/9e35ad1e-749e-75b6-0539-1e80cea1817b/JAY11.jpg/100x109bb.jpg"
   },
   {
    "id": "am:1702123117",
@@ -2615,182 +2661,19 @@
     {
      "kind": "dance",
      "source": "YouTube 舞蹈影片",
-     "rank": 12,
-     "videoCount": 29,
-     "previousRank": 9
+     "rank": 9,
+     "videoCount": 33,
+     "previousRank": 12
     },
     {
      "kind": "dance",
      "source": "YouTube Shorts",
-     "rank": 5,
-     "videoCount": 28,
-     "previousRank": 4
+     "rank": 2,
+     "videoCount": 32,
+     "previousRank": 5
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ee/a7/30/eea730c4-3d0e-a6d0-3481-76997cc3d07a/888272121469_Cover.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:1834199249",
-   "title": "連名帶姓",
-   "artist": "張惠妹",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E9%80%A3%E5%90%8D%E5%B8%B6%E5%A7%93/1834198554?i=1834199249"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E9%80%A3%E5%90%8D%E5%B8%B6%E5%A7%93+%E5%BC%B5%E6%83%A0%E5%A6%B9+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 41
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/ea/32/4aea3283-2bcf-c075-ad2d-c48bf6e19dcd/cover.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:1822439986",
-   "title": "Deja Vu",
-   "artist": "RESCENE",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/deja-vu/1822439985?i=1822439986&uo=4"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=Deja+Vu+RESCENE+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 韓國",
-     "rank": 41
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/4e/e4/e34ee4d9-47a3-8b51-b6cc-4d991508f0b5/cover_KM0023041_1.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:1744448416",
-   "title": "How Sweet",
-   "artist": "NewJeans",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/how-sweet/1744448415?i=1744448416&uo=4"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=How+Sweet+NewJeans+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 韓國",
-     "rank": 42
-    },
-    {
-     "kind": "dance",
-     "source": "YouTube 舞蹈影片",
-     "rank": 25,
-     "videoCount": 17,
-     "previousRank": 29
-    },
-    {
-     "kind": "dance",
-     "source": "YouTube Shorts",
-     "rank": 27,
-     "videoCount": 9,
-     "previousRank": 31
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/68/ca/bf68ca64-4acd-543f-bc78-455f11f06105/196922889738_Cover.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:1717034230",
-   "title": "唯一",
-   "artist": "鄧紫棋",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E5%94%AF%E4%B8%80/1717034215?i=1717034230"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E5%94%AF%E4%B8%80+%E9%84%A7%E7%B4%AB%E6%A3%8B+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 43
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/81/62/cb/8162cbd8-5089-39ee-430b-b7e354a0e957/196871644518.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:1598537212",
-   "title": "When it snows (feat. HEIZE)",
-   "artist": "Lee Mujin",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/when-it-snows-feat-heize/1598537211?i=1598537212&uo=4"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=When+it+snows+Lee+Mujin+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 韓國",
-     "rank": 43
-    },
-    {
-     "kind": "dance",
-     "source": "YouTube 舞蹈影片",
-     "rank": 33,
-     "videoCount": 7,
-     "previousRank": 35
-    },
-    {
-     "kind": "dance",
-     "source": "YouTube Shorts",
-     "rank": 31,
-     "videoCount": 6,
-     "previousRank": 33
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/26/2d/da/262ddac9-329d-fb00-8e3f-1d6f2d3219e5/cover_KM0014407_1.jpg/600x600bb.jpg"
   },
   {
    "id": "am:1687085293",
@@ -2814,10 +2697,37 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 44
+     "rank": 41
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/cd/fd/91/cdfd9186-7873-4575-c953-f8186af24a24/5054197684074.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1543850904",
+   "title": "거리에서",
+   "artist": "成始璄",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%EA%B1%B0%EB%A6%AC%EC%97%90%EC%84%9C/1543850903?i=1543850904&uo=4"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%EA%B1%B0%EB%A6%AC%EC%97%90%EC%84%9C+%E6%88%90%E5%A7%8B%E7%92%84+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 韓國",
+     "rank": 41
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/21/7c/88/217c88ed-80bf-adfa-7cdf-a5c219daf9f7/8809784722939.jpg/600x600bb.jpg"
   },
   {
    "id": "am:1841828520",
@@ -2841,105 +2751,24 @@
     {
      "kind": "streaming",
      "source": "Apple Music 韓國",
-     "rank": 44
+     "rank": 42
     },
     {
      "kind": "dance",
      "source": "YouTube 舞蹈影片",
-     "rank": 15,
-     "videoCount": 25,
-     "previousRank": 18
+     "rank": 16,
+     "videoCount": 26,
+     "previousRank": 15
     },
     {
      "kind": "dance",
      "source": "YouTube Shorts",
-     "rank": 16,
+     "rank": 18,
      "videoCount": 17,
-     "previousRank": 19
+     "previousRank": 16
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/df/26/ea/df26eafa-06e8-8bd0-4180-5ba91fb91c39/888735953859.png/600x600bb.jpg"
-  },
-  {
-   "id": "am:6835774183",
-   "title": "燕子",
-   "artist": "徐佳瑩",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E7%87%95%E5%AD%90/6835774178?i=6835774183"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E7%87%95%E5%AD%90+%E5%BE%90%E4%BD%B3%E7%91%A9+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 45
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/38/e9/5138e99a-5a56-3c55-4304-29fde4a47dff/4711720353227.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:6805367598",
-   "title": "Nostalgia",
-   "artist": "BIG Naughty",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/nostalgia/6805367597?i=6805367598&uo=4"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=Nostalgia+BIG+Naughty+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 韓國",
-     "rank": 45
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/e1/62/d9e162a7-7125-6cd0-2df5-a4a3c909c285/cover_KM0025140_1.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:1336404847",
-   "title": "等你下課 (with 楊瑞代)",
-   "artist": "周杰倫",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E7%AD%89%E4%BD%A0%E4%B8%8B%E8%AA%B2-with-%E6%A5%8A%E7%91%9E%E4%BB%A3/1336404440?i=1336404847"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E7%AD%89%E4%BD%A0%E4%B8%8B%E8%AA%B2+%E5%91%A8%E6%9D%B0%E5%80%AB+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 46
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/85/a5/52/85a55237-6d96-a656-21cf-715b72be15a9/cover.jpg/600x600bb.jpg"
   },
   {
    "id": "am:1635469694",
@@ -2963,40 +2792,40 @@
     {
      "kind": "streaming",
      "source": "Apple Music 韓國",
-     "rank": 46
+     "rank": 43
     },
     {
      "kind": "dance",
      "source": "YouTube 舞蹈影片",
-     "rank": 17,
-     "videoCount": 24,
-     "previousRank": 23
+     "rank": 15,
+     "videoCount": 28,
+     "previousRank": 17
     },
     {
      "kind": "dance",
      "source": "YouTube Shorts",
-     "rank": 17,
+     "rank": 19,
      "videoCount": 16,
-     "previousRank": 20
+     "previousRank": 17
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/4e/64/34/4e64344b-3ac6-c503-2c41-257a15401416/192641873096_Cover.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:6829122414",
-   "title": "Hong Kong (feat. 王菲季候風)",
-   "artist": "The Weeknd",
+   "id": "am:1497822969",
+   "title": "離開我的依賴",
+   "artist": "王艷薇",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/hong-kong-feat-%E7%8E%8B%E8%8F%B2%E5%AD%A3%E5%80%99%E9%A2%A8/6829122413?i=6829122414"
+     "url": "https://music.apple.com/tw/album/%E9%9B%A2%E9%96%8B%E6%88%91%E7%9A%84%E4%BE%9D%E8%B3%B4/1497822968?i=1497822969"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=Hong+Kong+The+Weeknd+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=%E9%9B%A2%E9%96%8B%E6%88%91%E7%9A%84%E4%BE%9D%E8%B3%B4+%E7%8E%8B%E8%89%B7%E8%96%87+dance+practice"
     }
    ],
    "credits": [],
@@ -3004,10 +2833,78 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 47
+     "rank": 44
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/b2/81/0bb281a4-14af-a403-4af4-c39aa3f0d872/ticket.kusbehtm.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/90/11/bf/9011bf46-ff67-d9a7-13be-db630b8804e5/4710679451862_cover.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:202117984",
+   "title": "Last Christmas (Single Version)",
+   "artist": "Wham!",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/last-christmas-single-version/202117886?i=202117984&uo=4"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=Last+Christmas+Wham%21+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 韓國",
+     "rank": 44
+    },
+    {
+     "kind": "dance",
+     "source": "YouTube 舞蹈影片",
+     "rank": 28,
+     "videoCount": 19,
+     "previousRank": 29
+    },
+    {
+     "kind": "dance",
+     "source": "YouTube Shorts",
+     "rank": 25,
+     "videoCount": 15,
+     "previousRank": 30
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:6780772534",
+   "title": "沒有人像我一樣 (影集《欠妳的那場婚禮》主題曲)",
+   "artist": "宇宙人",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E6%B2%92%E6%9C%89%E4%BA%BA%E5%83%8F%E6%88%91%E4%B8%80%E6%A8%A3-%E5%BD%B1%E9%9B%86-%E6%AC%A0%E5%A6%B3%E7%9A%84%E9%82%A3%E5%A0%B4%E5%A9%9A%E7%A6%AE-%E4%B8%BB%E9%A1%8C%E6%9B%B2/6780772532?i=6780772534"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E6%B2%92%E6%9C%89%E4%BA%BA%E5%83%8F%E6%88%91%E4%B8%80%E6%A8%A3+%E5%AE%87%E5%AE%99%E4%BA%BA+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 45
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/96/4a/7e/964a7eeb-a490-c146-2776-6fb3de4eab5c/1.jpg/600x600bb.jpg"
   },
   {
    "id": "am:1635469851",
@@ -3031,40 +2928,40 @@
     {
      "kind": "streaming",
      "source": "Apple Music 韓國",
-     "rank": 47
+     "rank": 45
     },
     {
      "kind": "dance",
      "source": "YouTube 舞蹈影片",
-     "rank": 9,
-     "videoCount": 30,
-     "previousRank": 11
+     "rank": 10,
+     "videoCount": 32,
+     "previousRank": 9
     },
     {
      "kind": "dance",
      "source": "YouTube Shorts",
-     "rank": 10,
-     "videoCount": 22,
-     "previousRank": 6
+     "rank": 6,
+     "videoCount": 25,
+     "previousRank": 10
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/4e/64/34/4e64344b-3ac6-c503-2c41-257a15401416/192641873096_Cover.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:6837211884",
-   "title": "不情之請",
-   "artist": "張惠妹",
+   "id": "am:6769327013",
+   "title": "玻璃",
+   "artist": "Gareth.T",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E4%B8%8D%E6%83%85%E4%B9%8B%E8%AB%8B/6837211876?i=6837211884"
+     "url": "https://music.apple.com/tw/album/%E7%8E%BB%E7%92%83/6769327003?i=6769327013"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E4%B8%8D%E6%83%85%E4%B9%8B%E8%AB%8B+%E5%BC%B5%E6%83%A0%E5%A6%B9+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=%E7%8E%BB%E7%92%83+Gareth.T+dance+practice"
     }
    ],
    "credits": [],
@@ -3072,10 +2969,64 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 48
+     "rank": 46
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/4a/2e/5c4a2ec2-520f-a6b4-dc4f-cad6be6ff33c/26UM1IM47798.rgb.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/1a/be/1c1abe3a-2eb6-216c-9040-797bb98464d1/827568024145.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:6805367598",
+   "title": "Nostalgia",
+   "artist": "BIG Naughty",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/nostalgia/6805367597?i=6805367598&uo=4"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=Nostalgia+BIG+Naughty+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 韓國",
+     "rank": 46
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/e1/62/d9e162a7-7125-6cd0-2df5-a4a3c909c285/cover_KM0025140_1.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1717034230",
+   "title": "唯一",
+   "artist": "鄧紫棋",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E5%94%AF%E4%B8%80/1717034215?i=1717034230"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E5%94%AF%E4%B8%80+%E9%84%A7%E7%B4%AB%E6%A3%8B+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 47
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/81/62/cb/8162cbd8-5089-39ee-430b-b7e354a0e957/196871644518.jpg/600x600bb.jpg"
   },
   {
    "id": "am:6822369089",
@@ -3099,8 +3050,76 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 86
+     "rank": 89
     },
+    {
+     "kind": "streaming",
+     "source": "Apple Music 韓國",
+     "rank": 47
+    },
+    {
+     "kind": "dance",
+     "source": "YouTube 舞蹈影片",
+     "rank": 13,
+     "videoCount": 29,
+     "previousRank": 10
+    },
+    {
+     "kind": "dance",
+     "source": "YouTube Shorts",
+     "rank": 13,
+     "videoCount": 21,
+     "previousRank": 12
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/2f/77/012f77a7-f38e-6799-5e8b-16d0756df44d/885288585919.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:6844427559",
+   "title": "霧",
+   "artist": "王菲",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E9%9C%A7/6844427279?i=6844427559"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E9%9C%A7+%E7%8E%8B%E8%8F%B2+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 48
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/07/00/2707001b-1bec-47b9-8153-ce1b2beabb4c/26UM1IM55323.rgb.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1598537212",
+   "title": "When it snows (feat. HEIZE)",
+   "artist": "Lee Mujin",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/when-it-snows-feat-heize/1598537211?i=1598537212&uo=4"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=When+it+snows+Lee+Mujin+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
     {
      "kind": "streaming",
      "source": "Apple Music 韓國",
@@ -3109,19 +3128,90 @@
     {
      "kind": "dance",
      "source": "YouTube 舞蹈影片",
-     "rank": 10,
-     "videoCount": 30,
-     "previousRank": 8
+     "rank": 30,
+     "videoCount": 10,
+     "previousRank": 33
     },
     {
      "kind": "dance",
      "source": "YouTube Shorts",
-     "rank": 12,
-     "videoCount": 20,
-     "previousRank": 13
+     "rank": 26,
+     "videoCount": 9,
+     "previousRank": 31
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/2f/77/012f77a7-f38e-6799-5e8b-16d0756df44d/885288585919.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/26/2d/da/262ddac9-329d-fb00-8e3f-1d6f2d3219e5/cover_KM0014407_1.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:6835774365",
+   "title": "聲音的隱喻",
+   "artist": "徐佳瑩",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E8%81%B2%E9%9F%B3%E7%9A%84%E9%9A%B1%E5%96%BB/6835774178?i=6835774365"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E8%81%B2%E9%9F%B3%E7%9A%84%E9%9A%B1%E5%96%BB+%E5%BE%90%E4%BD%B3%E7%91%A9+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 49
+    },
+    {
+     "kind": "streaming",
+     "source": "YouTube 台灣熱門",
+     "rank": 15
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/38/e9/5138e99a-5a56-3c55-4304-29fde4a47dff/4711720353227.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:6797774239",
+   "title": "Pop Off Pop Off",
+   "artist": "KiiiKiii",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/kr/album/pop-off-pop-off/6797773845?i=6797774239"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=Pop+Off+Pop+Off+KiiiKiii+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 韓國",
+     "rank": 49
+    },
+    {
+     "kind": "dance",
+     "source": "YouTube 舞蹈影片",
+     "rank": 8,
+     "videoCount": 34
+    },
+    {
+     "kind": "dance",
+     "source": "YouTube Shorts",
+     "rank": 11,
+     "videoCount": 22
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/78/84/f3/7884f392-c186-f234-fc2a-7a7b5edeb9ba/cover_KM0025032_1.jpg/600x600bb.jpg"
   },
   {
    "id": "am:6812956004",
@@ -3145,299 +3235,10 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 49
-    },
-    {
-     "kind": "dance",
-     "source": "YouTube 舞蹈影片",
-     "rank": 22,
-     "videoCount": 18,
-     "previousRank": 20
-    },
-    {
-     "kind": "dance",
-     "source": "YouTube Shorts",
-     "rank": 22,
-     "videoCount": 13,
-     "previousRank": 17
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/f1/ab/48f1abb9-adb8-1880-f829-1657fff3e7f3/8809928956848_Cover.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:1613687889",
-   "title": "Let Me Love My Youth",
-   "artist": "HANRORO",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/let-me-love-my-youth/1613687888?i=1613687889&uo=4"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=Let+Me+Love+My+Youth+HANRORO+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 韓國",
-     "rank": 49
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/94/a7/8a/94a78a28-89b4-750a-7b05-48671002814b/8809851794067.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:6841269756",
-   "title": "Eyes",
-   "artist": "CODE KUNST & Crush",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/eyes/6841269747?i=6841269756&uo=4"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=Eyes+CODE+KUNST+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 韓國",
      "rank": 50
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:1871400637",
-   "title": "不為誰而作的歌",
-   "artist": "林俊傑",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E4%B8%8D%E7%82%BA%E8%AA%B0%E8%80%8C%E4%BD%9C%E7%9A%84%E6%AD%8C/1871400633?i=1871400637"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E4%B8%8D%E7%82%BA%E8%AA%B0%E8%80%8C%E4%BD%9C%E7%9A%84%E6%AD%8C+%E6%9E%97%E4%BF%8A%E5%82%91+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 51
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/d8/71/3dd8711e-41ec-29ee-72b6-0a2a480031d0/4711720281483.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:535739351",
-   "title": "簡單愛",
-   "artist": "周杰倫",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E7%B0%A1%E5%96%AE%E6%84%9B/535739206?i=535739351"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E7%B0%A1%E5%96%AE%E6%84%9B+%E5%91%A8%E6%9D%B0%E5%80%AB+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 52
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a4/f2/f0/a4f2f0d4-cc80-d1a0-7f20-a0cc842a523c/JAY.jpg/100x115bb.jpg"
-  },
-  {
-   "id": "am:1844793532",
-   "title": "左轉燈 (1000 Times+1) [feat. mac ova seas]",
-   "artist": "派偉俊",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E5%B7%A6%E8%BD%89%E7%87%88-1000-times-1-feat-mac-ova-seas/1844793531?i=1844793532"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E5%B7%A6%E8%BD%89%E7%87%88+%281000+Times%2B1%29+%E6%B4%BE%E5%81%89%E4%BF%8A+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 53
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8a/6d/e9/8a6de9b4-6cfc-36b5-e1cd-99f87fdb87a8/macovaseas_COVER.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:6836633819",
-   "title": "花見",
-   "artist": "A-Lin",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E8%8A%B1%E8%A6%8B/6836633818?i=6836633819"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E8%8A%B1%E8%A6%8B+A-Lin+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 54
-    },
-    {
-     "kind": "streaming",
-     "source": "YouTube 台灣熱門",
-     "rank": 9
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/f1/7c/47f17ce3-536c-695c-fe21-4bbc720dd3d2/26UM1IM48155.rgb.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:1773452221",
-   "title": "APT.",
-   "artist": "ROSÉ & Bruno Mars",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/apt/1773452219?i=1773452221"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=APT.+ROS%C3%89+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 55
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/1a/7d/2d1a7d91-587e-0ceb-d434-327bd66d9e86/075679628312.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:1579903651",
-   "title": "特別的人",
-   "artist": "方大同",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E7%89%B9%E5%88%A5%E7%9A%84%E4%BA%BA/1579903639?i=1579903651"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E7%89%B9%E5%88%A5%E7%9A%84%E4%BA%BA+%E6%96%B9%E5%A4%A7%E5%90%8C+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 57
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/35/d7/2a/35d72a0a-7e0c-fc2d-b2da-4bd030219997/190296501159.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:298837675",
-   "title": "開始懂了",
-   "artist": "孫燕姿",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E9%96%8B%E5%A7%8B%E6%87%82%E4%BA%86/298837646?i=298837675"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E9%96%8B%E5%A7%8B%E6%87%82%E4%BA%86+%E5%AD%AB%E7%87%95%E5%A7%BF+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 58
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/0f/99/a7/mzi.zsimusvk.jpg/100x89bb.jpg"
-  },
-  {
-   "id": "am:1790602218",
-   "title": "跳樓機",
-   "artist": "LBI利比",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E8%B7%B3%E6%A8%93%E6%A9%9F/1790602217?i=1790602218"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E8%B7%B3%E6%A8%93%E6%A9%9F+LBI%E5%88%A9%E6%AF%94+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 59
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/86/27/5c8627d2-719a-07ca-1713-17ad694fc141/196872814286.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/f1/ab/48f1abb9-adb8-1880-f829-1657fff3e7f3/8809928956848_Cover.jpg/600x600bb.jpg"
   },
   {
    "id": "am:1772644601",
@@ -3461,220 +3262,31 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 60
+     "rank": 58
+    },
+    {
+     "kind": "streaming",
+     "source": "Apple Music 韓國",
+     "rank": 50
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/26/5d/1a265da7-ff45-8df0-ee94-7b79becfc7d9/888735949562.png/600x600bb.jpg"
   },
   {
-   "id": "am:1596532400",
-   "title": "Dynamite",
-   "artist": "防彈少年團",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/dynamite/1596532185?i=1596532400"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=Dynamite+BTS+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 61
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/22/f3/8f/22f38fb9-1690-326a-d891-7aa946c2b06f/195497623273_Cover.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:1616484709",
-   "title": "摯友",
-   "artist": "A-Lin",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E6%91%AF%E5%8F%8B/1616484313?i=1616484709"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E6%91%AF%E5%8F%8B+A-Lin+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 62
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/9d/0c/0e/9d0c0eb2-eb20-d04b-674c-760511409eea/196589007995.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:1712228426",
-   "title": "離開的一路上",
-   "artist": "理想混蛋",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E9%9B%A2%E9%96%8B%E7%9A%84%E4%B8%80%E8%B7%AF%E4%B8%8A/1712228170?i=1712228426"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E9%9B%A2%E9%96%8B%E7%9A%84%E4%B8%80%E8%B7%AF%E4%B8%8A+%E7%90%86%E6%83%B3%E6%B7%B7%E8%9B%8B+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 63
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/26/83/d6/2683d6f6-49a4-ad28-b5ca-b2314e7b78d8/cover.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:6793277028",
-   "title": "Less than a Lover",
-   "artist": "JENNIE",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/less-than-a-lover/6793277024?i=6793277028"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=Less+than+a+Lover+JENNIE+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 64
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/ac/90/8dac9090-2a14-20d9-ed97-6a35ad299beb/196874620281.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:6812635396",
-   "title": "大船",
-   "artist": "田馥甄",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E5%A4%A7%E8%88%B9/6812635395?i=6812635396"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E5%A4%A7%E8%88%B9+%E7%94%B0%E9%A6%A5%E7%94%84+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 65
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/49/4c/64494cca-8338-c4d2-7225-951b8d183cd3/cover.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:542922095",
-   "title": "十年",
-   "artist": "陳奕迅",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E5%8D%81%E5%B9%B4/542922079?i=542922095"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E5%8D%81%E5%B9%B4+%E9%99%B3%E5%A5%95%E8%BF%85+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 66
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/56/e6/66/56e6661d-e570-782f-fbc8-e7b12e38f1a7/EEG3035V1-_-.jpg/100x114bb.jpg"
-  },
-  {
-   "id": "am:6812635404",
-   "title": "值得紀念的垃圾",
-   "artist": "田馥甄",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E5%80%BC%E5%BE%97%E7%B4%80%E5%BF%B5%E7%9A%84%E5%9E%83%E5%9C%BE/6812635395?i=6812635404"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E5%80%BC%E5%BE%97%E7%B4%80%E5%BF%B5%E7%9A%84%E5%9E%83%E5%9C%BE+%E7%94%B0%E9%A6%A5%E7%94%84+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 67
-    },
-    {
-     "kind": "streaming",
-     "source": "YouTube 台灣熱門",
-     "rank": 12
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/49/4c/64494cca-8338-c4d2-7225-951b8d183cd3/cover.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:1887246591",
-   "title": "那天下雨了",
+   "id": "am:1336404847",
+   "title": "等你下課 (with 楊瑞代)",
    "artist": "周杰倫",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E9%82%A3%E5%A4%A9%E4%B8%8B%E9%9B%A8%E4%BA%86/1887246588?i=1887246591"
+     "url": "https://music.apple.com/tw/album/%E7%AD%89%E4%BD%A0%E4%B8%8B%E8%AA%B2-with-%E6%A5%8A%E7%91%9E%E4%BB%A3/1336404440?i=1336404847"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E9%82%A3%E5%A4%A9%E4%B8%8B%E9%9B%A8%E4%BA%86+%E5%91%A8%E6%9D%B0%E5%80%AB+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=%E7%AD%89%E4%BD%A0%E4%B8%8B%E8%AA%B2+%E5%91%A8%E6%9D%B0%E5%80%AB+dance+practice"
     }
    ],
    "credits": [],
@@ -3682,26 +3294,26 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 68
+     "rank": 51
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/31/e9/4731e94b-a04e-87fd-e7e4-6ab6fd11e17b/4000x4000_fa.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/85/a5/52/85a55237-6d96-a656-21cf-715b72be15a9/cover.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:1655821308",
-   "title": "對等關係 (feat. 張惠妹)",
-   "artist": "李榮浩",
+   "id": "am:6829122414",
+   "title": "Hong Kong (feat. 王菲季候風)",
+   "artist": "The Weeknd",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E5%B0%8D%E7%AD%89%E9%97%9C%E4%BF%82-feat-%E5%BC%B5%E6%83%A0%E5%A6%B9/1655820982?i=1655821308"
+     "url": "https://music.apple.com/tw/album/hong-kong-feat-%E7%8E%8B%E8%8F%B2%E5%AD%A3%E5%80%99%E9%A2%A8/6829122413?i=6829122414"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E5%B0%8D%E7%AD%89%E9%97%9C%E4%BF%82+%E6%9D%8E%E6%A6%AE%E6%B5%A9+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=Hong+Kong+The+Weeknd+dance+practice"
     }
    ],
    "credits": [],
@@ -3709,26 +3321,26 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 69
+     "rank": 52
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a4/58/75/a4587565-4551-7778-227b-d8d001dc7efd/5054197465970.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/b2/81/0bb281a4-14af-a403-4af4-c39aa3f0d872/ticket.kusbehtm.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:1788007696",
-   "title": "可惜沒如果",
+   "id": "am:1871400637",
+   "title": "不為誰而作的歌",
    "artist": "林俊傑",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E5%8F%AF%E6%83%9C%E6%B2%92%E5%A6%82%E6%9E%9C/1788007687?i=1788007696"
+     "url": "https://music.apple.com/tw/album/%E4%B8%8D%E7%82%BA%E8%AA%B0%E8%80%8C%E4%BD%9C%E7%9A%84%E6%AD%8C/1871400633?i=1871400637"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E5%8F%AF%E6%83%9C%E6%B2%92%E5%A6%82%E6%9E%9C+%E6%9E%97%E4%BF%8A%E5%82%91+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=%E4%B8%8D%E7%82%BA%E8%AA%B0%E8%80%8C%E4%BD%9C%E7%9A%84%E6%AD%8C+%E6%9E%97%E4%BF%8A%E5%82%91+dance+practice"
     }
    ],
    "credits": [],
@@ -3736,26 +3348,26 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 70
+     "rank": 54
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/5a/1b/575a1bc9-ca86-7549-e873-b55663ba6276/4711508105925.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/d8/71/3dd8711e-41ec-29ee-72b6-0a2a480031d0/4711720281483.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:1839368227",
-   "title": "一夜一夜一夜",
-   "artist": "盧廣仲",
+   "id": "am:6835774183",
+   "title": "燕子",
+   "artist": "徐佳瑩",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E4%B8%80%E5%A4%9C%E4%B8%80%E5%A4%9C%E4%B8%80%E5%A4%9C/1839368226?i=1839368227"
+     "url": "https://music.apple.com/tw/album/%E7%87%95%E5%AD%90/6835774178?i=6835774183"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E4%B8%80%E5%A4%9C%E4%B8%80%E5%A4%9C%E4%B8%80%E5%A4%9C+%E7%9B%A7%E5%BB%A3%E4%BB%B2+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=%E7%87%95%E5%AD%90+%E5%BE%90%E4%BD%B3%E7%91%A9+dance+practice"
     }
    ],
    "credits": [],
@@ -3763,26 +3375,26 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 71
+     "rank": 55
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/85/8f/ee858f39-7c88-5390-4061-6f2de8c43279/4711508138732.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/38/e9/5138e99a-5a56-3c55-4304-29fde4a47dff/4711720353227.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:1868862387",
-   "title": "NORMAL",
-   "artist": "防彈少年團",
+   "id": "am:535739351",
+   "title": "簡單愛",
+   "artist": "周杰倫",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/normal/1868862375?i=1868862387"
+     "url": "https://music.apple.com/tw/album/%E7%B0%A1%E5%96%AE%E6%84%9B/535739206?i=535739351"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=NORMAL+BTS+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=%E7%B0%A1%E5%96%AE%E6%84%9B+%E5%91%A8%E6%9D%B0%E5%80%AB+dance+practice"
     }
    ],
    "credits": [],
@@ -3790,96 +3402,10 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 72
+     "rank": 56
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:1599172208",
-   "title": "Boy With Luv (feat. Halsey)",
-   "artist": "防彈少年團",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/boy-with-luv-feat-halsey/1599171924?i=1599172208"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=Boy+With+Luv+BTS+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 73
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/40/d4/93/40d493e3-ac9e-1746-8d4c-f380f27c97cb/193483706238_Cover.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:6834436963",
-   "title": "GiiiRIP",
-   "artist": "BIGBANG",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/giiirip/6834436962?i=6834436963"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=GiiiRIP+BIGBANG+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 74
-    },
-    {
-     "kind": "streaming",
-     "source": "YouTube 台灣熱門",
-     "rank": 10
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/29/40/132940f6-6b2d-7625-46be-2f22590c0bb3/8809519881573_cover.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:6819587772",
-   "title": "Drip",
-   "artist": "ATEEZ",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/drip/6819587309?i=6819587772"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=Drip+ATEEZ+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 75
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c3/c5/84/c3c5844d-602e-e7b7-1efa-2b6bdddc9141/196874851814.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a4/f2/f0/a4f2f0d4-cc80-d1a0-7f20-a0cc842a523c/JAY.jpg/100x115bb.jpg"
   },
   {
    "id": "am:546243295",
@@ -3903,10 +3429,619 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 76
+     "rank": 57
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/47/eb/87/47eb8792-8fd0-8d82-4240-c6ccab124e0d/To_Hebe.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1844793532",
+   "title": "左轉燈 (1000 Times+1) [feat. mac ova seas]",
+   "artist": "派偉俊",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E5%B7%A6%E8%BD%89%E7%87%88-1000-times-1-feat-mac-ova-seas/1844793531?i=1844793532"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E5%B7%A6%E8%BD%89%E7%87%88+%281000+Times%2B1%29+%E6%B4%BE%E5%81%89%E4%BF%8A+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 59
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8a/6d/e9/8a6de9b4-6cfc-36b5-e1cd-99f87fdb87a8/macovaseas_COVER.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1579903651",
+   "title": "特別的人",
+   "artist": "方大同",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E7%89%B9%E5%88%A5%E7%9A%84%E4%BA%BA/1579903639?i=1579903651"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E7%89%B9%E5%88%A5%E7%9A%84%E4%BA%BA+%E6%96%B9%E5%A4%A7%E5%90%8C+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 60
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/35/d7/2a/35d72a0a-7e0c-fc2d-b2da-4bd030219997/190296501159.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:6844427558",
+   "title": "Interlude 1",
+   "artist": "王菲",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/interlude-1/6844427279?i=6844427558"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=Interlude+1+%E7%8E%8B%E8%8F%B2+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 61
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/07/00/2707001b-1bec-47b9-8153-ce1b2beabb4c/26UM1IM55323.rgb.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:298837675",
+   "title": "開始懂了",
+   "artist": "孫燕姿",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E9%96%8B%E5%A7%8B%E6%87%82%E4%BA%86/298837646?i=298837675"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E9%96%8B%E5%A7%8B%E6%87%82%E4%BA%86+%E5%AD%AB%E7%87%95%E5%A7%BF+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 62
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/0f/99/a7/mzi.zsimusvk.jpg/100x89bb.jpg"
+  },
+  {
+   "id": "am:6836633819",
+   "title": "花見",
+   "artist": "A-Lin",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E8%8A%B1%E8%A6%8B/6836633818?i=6836633819"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E8%8A%B1%E8%A6%8B+A-Lin+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 64
+    },
+    {
+     "kind": "streaming",
+     "source": "YouTube 台灣熱門",
+     "rank": 11
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/f1/7c/47f17ce3-536c-695c-fe21-4bbc720dd3d2/26UM1IM48155.rgb.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1790602218",
+   "title": "跳樓機",
+   "artist": "LBI利比",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E8%B7%B3%E6%A8%93%E6%A9%9F/1790602217?i=1790602218"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E8%B7%B3%E6%A8%93%E6%A9%9F+LBI%E5%88%A9%E6%AF%94+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 65
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/86/27/5c8627d2-719a-07ca-1713-17ad694fc141/196872814286.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1596532400",
+   "title": "Dynamite",
+   "artist": "防彈少年團",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/dynamite/1596532185?i=1596532400"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=Dynamite+BTS+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 66
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/22/f3/8f/22f38fb9-1690-326a-d891-7aa946c2b06f/195497623273_Cover.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:6812635396",
+   "title": "大船",
+   "artist": "田馥甄",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E5%A4%A7%E8%88%B9/6812635395?i=6812635396"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E5%A4%A7%E8%88%B9+%E7%94%B0%E9%A6%A5%E7%94%84+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 67
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/49/4c/64494cca-8338-c4d2-7225-951b8d183cd3/cover.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:6812635404",
+   "title": "值得紀念的垃圾",
+   "artist": "田馥甄",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E5%80%BC%E5%BE%97%E7%B4%80%E5%BF%B5%E7%9A%84%E5%9E%83%E5%9C%BE/6812635395?i=6812635404"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E5%80%BC%E5%BE%97%E7%B4%80%E5%BF%B5%E7%9A%84%E5%9E%83%E5%9C%BE+%E7%94%B0%E9%A6%A5%E7%94%84+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 68
+    },
+    {
+     "kind": "streaming",
+     "source": "YouTube 台灣熱門",
+     "rank": 12
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/49/4c/64494cca-8338-c4d2-7225-951b8d183cd3/cover.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:6793277028",
+   "title": "Less than a Lover",
+   "artist": "JENNIE",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/less-than-a-lover/6793277024?i=6793277028"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=Less+than+a+Lover+JENNIE+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 69
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/ac/90/8dac9090-2a14-20d9-ed97-6a35ad299beb/196874620281.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1712228426",
+   "title": "離開的一路上",
+   "artist": "理想混蛋",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E9%9B%A2%E9%96%8B%E7%9A%84%E4%B8%80%E8%B7%AF%E4%B8%8A/1712228170?i=1712228426"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E9%9B%A2%E9%96%8B%E7%9A%84%E4%B8%80%E8%B7%AF%E4%B8%8A+%E7%90%86%E6%83%B3%E6%B7%B7%E8%9B%8B+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 70
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/26/83/d6/2683d6f6-49a4-ad28-b5ca-b2314e7b78d8/cover.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1616484709",
+   "title": "摯友",
+   "artist": "A-Lin",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E6%91%AF%E5%8F%8B/1616484313?i=1616484709"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E6%91%AF%E5%8F%8B+A-Lin+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 71
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/9d/0c/0e/9d0c0eb2-eb20-d04b-674c-760511409eea/196589007995.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1773452221",
+   "title": "APT.",
+   "artist": "ROSÉ & Bruno Mars",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/apt/1773452219?i=1773452221"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=APT.+ROS%C3%89+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 72
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/1a/7d/2d1a7d91-587e-0ceb-d434-327bd66d9e86/075679628312.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1655821308",
+   "title": "對等關係 (feat. 張惠妹)",
+   "artist": "李榮浩",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E5%B0%8D%E7%AD%89%E9%97%9C%E4%BF%82-feat-%E5%BC%B5%E6%83%A0%E5%A6%B9/1655820982?i=1655821308"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E5%B0%8D%E7%AD%89%E9%97%9C%E4%BF%82+%E6%9D%8E%E6%A6%AE%E6%B5%A9+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 73
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a4/58/75/a4587565-4551-7778-227b-d8d001dc7efd/5054197465970.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:542922095",
+   "title": "十年",
+   "artist": "陳奕迅",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E5%8D%81%E5%B9%B4/542922079?i=542922095"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E5%8D%81%E5%B9%B4+%E9%99%B3%E5%A5%95%E8%BF%85+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 74
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/56/e6/66/56e6661d-e570-782f-fbc8-e7b12e38f1a7/EEG3035V1-_-.jpg/100x114bb.jpg"
+  },
+  {
+   "id": "am:6844427573",
+   "title": "不無非",
+   "artist": "王菲",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E4%B8%8D%E7%84%A1%E9%9D%9E/6844427279?i=6844427573"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E4%B8%8D%E7%84%A1%E9%9D%9E+%E7%8E%8B%E8%8F%B2+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 75
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/07/00/2707001b-1bec-47b9-8153-ce1b2beabb4c/26UM1IM55323.rgb.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1868862387",
+   "title": "NORMAL",
+   "artist": "防彈少年團",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/normal/1868862375?i=1868862387"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=NORMAL+BTS+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 76
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:6834436963",
+   "title": "GiiiRIP",
+   "artist": "BIGBANG",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/giiirip/6834436962?i=6834436963"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=GiiiRIP+BIGBANG+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 77
+    },
+    {
+     "kind": "streaming",
+     "source": "YouTube 台灣熱門",
+     "rank": 13
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/29/40/132940f6-6b2d-7625-46be-2f22590c0bb3/8809519881573_cover.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1839368227",
+   "title": "一夜一夜一夜",
+   "artist": "盧廣仲",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E4%B8%80%E5%A4%9C%E4%B8%80%E5%A4%9C%E4%B8%80%E5%A4%9C/1839368226?i=1839368227"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E4%B8%80%E5%A4%9C%E4%B8%80%E5%A4%9C%E4%B8%80%E5%A4%9C+%E7%9B%A7%E5%BB%A3%E4%BB%B2+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 78
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/85/8f/ee858f39-7c88-5390-4061-6f2de8c43279/4711508138732.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:6819587772",
+   "title": "Drip",
+   "artist": "ATEEZ",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/drip/6819587309?i=6819587772"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=Drip+ATEEZ+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 79
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c3/c5/84/c3c5844d-602e-e7b7-1efa-2b6bdddc9141/196874851814.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1788007696",
+   "title": "可惜沒如果",
+   "artist": "林俊傑",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E5%8F%AF%E6%83%9C%E6%B2%92%E5%A6%82%E6%9E%9C/1788007687?i=1788007696"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E5%8F%AF%E6%83%9C%E6%B2%92%E5%A6%82%E6%9E%9C+%E6%9E%97%E4%BF%8A%E5%82%91+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 80
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/5a/1b/575a1bc9-ca86-7549-e873-b55663ba6276/4711508105925.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1887246591",
+   "title": "那天下雨了",
+   "artist": "周杰倫",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E9%82%A3%E5%A4%A9%E4%B8%8B%E9%9B%A8%E4%BA%86/1887246588?i=1887246591"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E9%82%A3%E5%A4%A9%E4%B8%8B%E9%9B%A8%E4%BA%86+%E5%91%A8%E6%9D%B0%E5%80%AB+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 81
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/31/e9/4731e94b-a04e-87fd-e7e4-6ab6fd11e17b/4000x4000_fa.jpg/600x600bb.jpg"
   },
   {
    "id": "am:1824122176",
@@ -3930,37 +4065,10 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 77
+     "rank": 82
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/11/d5/6011d55c-43a2-7d35-c929-edbadf842372/25UMGIM89639.rgb.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:6804744599",
-   "title": "I’m gonna TOESA (feat. Kian84)",
-   "artist": "SOYEON",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/im-gonna-toesa-feat-kian84/6804744597?i=6804744599"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=I%27m+gonna+TOESA+SOYEON+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 79
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/cf/ad/eacfadf8-14ab-07e4-d69b-b4c0c3897235/8804775411847.jpg/600x600bb.jpg"
   },
   {
    "id": "am:1480229675",
@@ -3984,10 +4092,37 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 80
+     "rank": 83
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/73/8c/2a/738c2a6b-a042-b475-04f0-56dff035c292/4711448407219.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:6844427561",
+   "title": "親愛",
+   "artist": "王菲",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/%E8%A6%AA%E6%84%9B/6844427279?i=6844427561"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=%E8%A6%AA%E6%84%9B+%E7%8E%8B%E8%8F%B2+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 84
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/07/00/2707001b-1bec-47b9-8153-ce1b2beabb4c/26UM1IM55323.rgb.jpg/600x600bb.jpg"
   },
   {
    "id": "am:1771105929",
@@ -4011,10 +4146,37 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 81
+     "rank": 85
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/14/66/2d14661b-345b-d0f3-4e86-56ef626e68aa/075679629203.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1599172208",
+   "title": "Boy With Luv (feat. Halsey)",
+   "artist": "防彈少年團",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/boy-with-luv-feat-halsey/1599171924?i=1599172208"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=Boy+With+Luv+BTS+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 86
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/40/d4/93/40d493e3-ac9e-1746-8d4c-f380f27c97cb/193483706238_Cover.jpg/600x600bb.jpg"
   },
   {
    "id": "am:1384259396",
@@ -4038,26 +4200,26 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 82
+     "rank": 88
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/38/1d/34/381d3452-82a8-990b-8741-ff9f6d7c6119/CV05_1_T.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:1574378625",
-   "title": "STAY",
-   "artist": "樂洛伊小子 & Justin Bieber",
+   "id": "am:1438207200",
+   "title": "有一種悲傷 (電影《比悲傷更悲傷的故事》主題曲)",
+   "artist": "A-Lin",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/stay/1574378620?i=1574378625"
+     "url": "https://music.apple.com/tw/album/%E6%9C%89%E4%B8%80%E7%A8%AE%E6%82%B2%E5%82%B7-%E9%9B%BB%E5%BD%B1-%E6%AF%94%E6%82%B2%E5%82%B7%E6%9B%B4%E6%82%B2%E5%82%B7%E7%9A%84%E6%95%85%E4%BA%8B-%E4%B8%BB%E9%A1%8C%E6%9B%B2/1438207199?i=1438207200"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=STAY+%E6%A8%82%E6%B4%9B%E4%BC%8A%E5%B0%8F%E5%AD%90+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=%E6%9C%89%E4%B8%80%E7%A8%AE%E6%82%B2%E5%82%B7+A-Lin+dance+practice"
     }
    ],
    "credits": [],
@@ -4065,10 +4227,10 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 83
+     "rank": 90
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e8/eb/cc/e8ebcc8d-6293-6e7f-7cc5-defa2bdbd4bd/886449399895.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4d/5f/73/4d5f7322-e657-0eda-7107-cefec377a985/886447347416.jpg/600x600bb.jpg"
   },
   {
    "id": "am:1757799717",
@@ -4092,26 +4254,26 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 84
+     "rank": 91
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c9/54/84/c954844d-079a-4b58-2d5b-8f7877ba979e/5021732443519.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:1342141668",
-   "title": "幾分之幾 (電影《花甲大人轉男孩》主題曲)",
-   "artist": "盧廣仲",
+   "id": "am:6804744599",
+   "title": "I’m gonna TOESA (feat. Kian84)",
+   "artist": "SOYEON",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E5%B9%BE%E5%88%86%E4%B9%8B%E5%B9%BE-%E9%9B%BB%E5%BD%B1-%E8%8A%B1%E7%94%B2%E5%A4%A7%E4%BA%BA%E8%BD%89%E7%94%B7%E5%AD%A9-%E4%B8%BB%E9%A1%8C%E6%9B%B2/1342141662?i=1342141668"
+     "url": "https://music.apple.com/tw/album/im-gonna-toesa-feat-kian84/6804744597?i=6804744599"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E5%B9%BE%E5%88%86%E4%B9%8B%E5%B9%BE+%E7%9B%A7%E5%BB%A3%E4%BB%B2+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=I%27m+gonna+TOESA+SOYEON+dance+practice"
     }
    ],
    "credits": [],
@@ -4119,37 +4281,10 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 85
+     "rank": 92
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5d/4e/36/5d4e360a-10c8-f695-858b-47cfa9ec5969/4713108186427.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:1599730941",
-   "title": "好不容易 (《華燈初上》片尾曲)",
-   "artist": "告五人",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E5%A5%BD%E4%B8%8D%E5%AE%B9%E6%98%93-%E8%8F%AF%E7%87%88%E5%88%9D%E4%B8%8A-%E7%89%87%E5%B0%BE%E6%9B%B2/1599730940?i=1599730941"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E5%A5%BD%E4%B8%8D%E5%AE%B9%E6%98%93+%E5%91%8A%E4%BA%94%E4%BA%BA+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 87
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/1f/ee/cb/1feecb69-544d-d246-89cd-cff3120414f5/1..jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/cf/ad/eacfadf8-14ab-07e4-d69b-b4c0c3897235/8804775411847.jpg/600x600bb.jpg"
   },
   {
    "id": "am:1694849138",
@@ -4173,15 +4308,42 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 88
+     "rank": 93
     },
     {
      "kind": "streaming",
      "source": "YouTube 台灣熱門",
-     "rank": 8
+     "rank": 6
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/86/80/48/86804834-eb90-62a1-2170-cd96f9963cac/4711099729722.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "am:1574378625",
+   "title": "STAY",
+   "artist": "樂洛伊小子 & Justin Bieber",
+   "officialDance": [],
+   "streaming": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/tw/album/stay/1574378620?i=1574378625"
+    }
+   ],
+   "related": [
+    {
+     "title": "在 YouTube 看這首歌的舞蹈影片",
+     "url": "https://www.youtube.com/results?search_query=STAY+%E6%A8%82%E6%B4%9B%E4%BC%8A%E5%B0%8F%E5%AD%90+dance+practice"
+    }
+   ],
+   "credits": [],
+   "signals": [
+    {
+     "kind": "streaming",
+     "source": "Apple Music 台灣",
+     "rank": 94
+    }
+   ],
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e8/eb/cc/e8ebcc8d-6293-6e7f-7cc5-defa2bdbd4bd/886449399895.jpg/600x600bb.jpg"
   },
   {
    "id": "am:6835781901",
@@ -4205,12 +4367,7 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 89
-    },
-    {
-     "kind": "streaming",
-     "source": "YouTube 台灣熱門",
-     "rank": 24
+     "rank": 95
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png/600x600bb.jpg"
@@ -4237,26 +4394,26 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 90
+     "rank": 96
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:1438207200",
-   "title": "有一種悲傷 (電影《比悲傷更悲傷的故事》主題曲)",
-   "artist": "A-Lin",
+   "id": "am:6844427560",
+   "title": "Interlude 2",
+   "artist": "王菲",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E6%9C%89%E4%B8%80%E7%A8%AE%E6%82%B2%E5%82%B7-%E9%9B%BB%E5%BD%B1-%E6%AF%94%E6%82%B2%E5%82%B7%E6%9B%B4%E6%82%B2%E5%82%B7%E7%9A%84%E6%95%85%E4%BA%8B-%E4%B8%BB%E9%A1%8C%E6%9B%B2/1438207199?i=1438207200"
+     "url": "https://music.apple.com/tw/album/interlude-2/6844427279?i=6844427560"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E6%9C%89%E4%B8%80%E7%A8%AE%E6%82%B2%E5%82%B7+A-Lin+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=Interlude+2+%E7%8E%8B%E8%8F%B2+dance+practice"
     }
    ],
    "credits": [],
@@ -4264,26 +4421,26 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 91
+     "rank": 97
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4d/5f/73/4d5f7322-e657-0eda-7107-cefec377a985/886447347416.jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/07/00/2707001b-1bec-47b9-8153-ce1b2beabb4c/26UM1IM55323.rgb.jpg/600x600bb.jpg"
   },
   {
-   "id": "am:1546062805",
-   "title": "愛人錯過",
-   "artist": "告五人",
+   "id": "am:1342141668",
+   "title": "幾分之幾 (電影《花甲大人轉男孩》主題曲)",
+   "artist": "盧廣仲",
    "officialDance": [],
    "streaming": [
     {
      "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E6%84%9B%E4%BA%BA%E9%8C%AF%E9%81%8E/1546062804?i=1546062805"
+     "url": "https://music.apple.com/tw/album/%E5%B9%BE%E5%88%86%E4%B9%8B%E5%B9%BE-%E9%9B%BB%E5%BD%B1-%E8%8A%B1%E7%94%B2%E5%A4%A7%E4%BA%BA%E8%BD%89%E7%94%B7%E5%AD%A9-%E4%B8%BB%E9%A1%8C%E6%9B%B2/1342141662?i=1342141668"
     }
    ],
    "related": [
     {
      "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E6%84%9B%E4%BA%BA%E9%8C%AF%E9%81%8E+%E5%91%8A%E4%BA%94%E4%BA%BA+dance+practice"
+     "url": "https://www.youtube.com/results?search_query=%E5%B9%BE%E5%88%86%E4%B9%8B%E5%B9%BE+%E7%9B%A7%E5%BB%A3%E4%BB%B2+dance+practice"
     }
    ],
    "credits": [],
@@ -4291,10 +4448,10 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 92
+     "rank": 98
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/10/ba/77/10ba77f4-47ae-8cb6-2913-cf49b78452b5/1..jpg/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5d/4e/36/5d4e360a-10c8-f695-858b-47cfa9ec5969/4713108186427.jpg/600x600bb.jpg"
   },
   {
    "id": "am:1598660938",
@@ -4318,118 +4475,10 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 93
+     "rank": 99
     }
    ],
    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/02/c5/18/02c518f5-ac06-3321-622e-08d9429fd968/192562556672_Cover.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:6775779188",
-   "title": "泡沫",
-   "artist": "鄧紫棋",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E6%B3%A1%E6%B2%AB/6775778892?i=6775779188"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E6%B3%A1%E6%B2%AB+%E9%84%A7%E7%B4%AB%E6%A3%8B+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 94
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/81/e6/0881e6e7-a51c-1a5b-bdae-c379f67dce79/887158129650.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:1592498330",
-   "title": "如果可以 (電影\"月老\"主題曲)",
-   "artist": "韋禮安",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E5%A6%82%E6%9E%9C%E5%8F%AF%E4%BB%A5-%E9%9B%BB%E5%BD%B1-%E6%9C%88%E8%80%81-%E4%B8%BB%E9%A1%8C%E6%9B%B2/1592498324?i=1592498330"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E5%A6%82%E6%9E%9C%E5%8F%AF%E4%BB%A5+%E9%9F%8B%E7%A6%AE%E5%AE%89+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 95
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5b/63/0c/5b630c9d-3b66-d1fa-9c2e-c7ceeac165fb/886449697779.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:6792884088",
-   "title": "Nicole Kidman",
-   "artist": "ADÉLA",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/nicole-kidman/6792883860?i=6792884088"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=Nicole+Kidman+AD%C3%89LA+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 96
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/77/7b/5d777b87-e796-0b3e-cef6-d37d993dd8fe/26UMGIM82371.rgb.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:1443352455",
-   "title": "淘汰",
-   "artist": "陳奕迅",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E6%B7%98%E6%B1%B0/1443352354?i=1443352455"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E6%B7%98%E6%B1%B0+%E9%99%B3%E5%A5%95%E8%BF%85+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
-     "rank": 98
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/cb/d6/27cbd6b4-c991-cd95-49e3-b6019462ff97/00602517338845.rgb.jpg/100x91bb.jpg"
   },
   {
    "id": "am:6812635415",
@@ -4453,37 +4502,10 @@
     {
      "kind": "streaming",
      "source": "Apple Music 台灣",
-     "rank": 99
-    }
-   ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/49/4c/64494cca-8338-c4d2-7225-951b8d183cd3/cover.jpg/600x600bb.jpg"
-  },
-  {
-   "id": "am:1810572087",
-   "title": "想和你看五月的晚霞",
-   "artist": "陳華",
-   "officialDance": [],
-   "streaming": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/tw/album/%E6%83%B3%E5%92%8C%E4%BD%A0%E7%9C%8B%E4%BA%94%E6%9C%88%E7%9A%84%E6%99%9A%E9%9C%9E/1810572081?i=1810572087"
-    }
-   ],
-   "related": [
-    {
-     "title": "在 YouTube 看這首歌的舞蹈影片",
-     "url": "https://www.youtube.com/results?search_query=%E6%83%B3%E5%92%8C%E4%BD%A0%E7%9C%8B%E4%BA%94%E6%9C%88%E7%9A%84%E6%99%9A%E9%9C%9E+%E9%99%B3%E8%8F%AF+dance+practice"
-    }
-   ],
-   "credits": [],
-   "signals": [
-    {
-     "kind": "streaming",
-     "source": "Apple Music 台灣",
      "rank": 100
     }
    ],
-   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/dc/27/8adc272e-97bc-e0c6-fa3d-5ba9a2d10602/4711232817897.png/600x600bb.jpg"
+   "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/49/4c/64494cca-8338-c4d2-7225-951b8d183cd3/cover.jpg/600x600bb.jpg"
   }
  ]
 }
