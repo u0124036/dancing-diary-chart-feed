@@ -79,6 +79,14 @@ class ReelsCandidatesTests(unittest.TestCase):
         self.assertEqual([e["item"]["id"] for e in result], ["2", "1"])
         self.assertEqual(result[0]["twRank"], 99)
 
+    def test_falls_back_to_artist_search(self):
+        def search(term, *_):
+            return [_itunes(9, "123-78", "BOYNEXTDOOR")] if term == "BOYNEXTDOOR" else []
+
+        result = bf.enrich_pool_with_reels(
+            [], [{"title": "123-78", "artist": "BOYNEXTDOOR", "weight": 1}], search_fn=search)
+        self.assertEqual([e["item"]["id"] for e in result], ["9"])
+
     def test_unmatched_song_is_skipped(self):
         pool = [_entry("1", "Magnetic", "ILLIT", tw_rank=1)]
         result = bf.enrich_pool_with_reels(

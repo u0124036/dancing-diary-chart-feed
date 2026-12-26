@@ -90,6 +90,7 @@ ARTIST_ALIAS_GROUPS = [
     ("防彈少年團", "BTS", "방탄소년단", "BANGTANTV"),
     ("IVE", "아이브"),
     ("ILLIT", "아일릿"),
+    ("宋枝恩", "Song Ji Eun", "송지은"),
     ("RESCENE", "리센느"),
     ("ATEEZ", "에이티즈"),
     ("TOMORROW X TOGETHER", "TXT", "투모로우바이투게더"),
@@ -976,16 +977,20 @@ def enrich_pool_with_reels(pool: list[dict], reels: list[dict], search_fn=itunes
             None,
         )
         if hit is None:
-            results = search_fn(f"{title} {artist}", "tw", 5)
-            rec = next(
-                (
-                    r for r in results
-                    if _video_matches_song(title, artist, r.get("trackName") or "", r.get("artistName") or "")
-                ),
-                None,
-            )
+            # iTunes 對含符號的曲名（如 123-78）可能查無結果，找不到時改用演出者名再比對一次。
+            for term, limit in ((f"{title} {artist}", 5), (artist, 100)):
+                results = search_fn(term, "tw", limit)
+                rec = next(
+                    (
+                        r for r in results
+                        if _video_matches_song(title, artist, r.get("trackName") or "", r.get("artistName") or "")
+                    ),
+                    None,
+                )
+                if rec is not None:
+                    break
             if rec is None:
-                got = "；".join(f"{r.get('trackName')} — {r.get('artistName')}" for r in results) or "無"
+                got = "；".join(f"{r.get('trackName')} — {r.get('artistName')}" for r in results[:5]) or "無"
                 print(f"Reels 候選歌在台灣 Apple Music 查無相符歌曲（略過）：{title} — {artist}｜搜尋結果：{got}", file=sys.stderr)
                 continue
             item = {
