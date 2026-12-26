@@ -976,15 +976,17 @@ def enrich_pool_with_reels(pool: list[dict], reels: list[dict], search_fn=itunes
             None,
         )
         if hit is None:
+            results = search_fn(f"{title} {artist}", "tw", 5)
             rec = next(
                 (
-                    r for r in search_fn(f"{title} {artist}", "tw", 5)
+                    r for r in results
                     if _video_matches_song(title, artist, r.get("trackName") or "", r.get("artistName") or "")
                 ),
                 None,
             )
             if rec is None:
-                print(f"Reels 候選歌在台灣 Apple Music 查無相符歌曲（略過）：{title} — {artist}", file=sys.stderr)
+                got = "；".join(f"{r.get('trackName')} — {r.get('artistName')}" for r in results) or "無"
+                print(f"Reels 候選歌在台灣 Apple Music 查無相符歌曲（略過）：{title} — {artist}｜搜尋結果：{got}", file=sys.stderr)
                 continue
             item = {
                 "id": str(rec["trackId"]),
