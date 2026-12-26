@@ -87,6 +87,14 @@ class ReelsCandidatesTests(unittest.TestCase):
             [], [{"title": "123-78", "artist": "BOYNEXTDOOR", "weight": 1}], search_fn=search)
         self.assertEqual([e["item"]["id"] for e in result], ["9"])
 
+    def test_similar_title_by_same_artist_is_not_matched(self):
+        want = [{"title": "Love Story", "artist": "A", "weight": 1}]
+        pool = [_entry("1", "Love", "A", tw_rank=1), _entry("2", "Love Story", "A", tw_rank=2)]
+        self.assertEqual([e["item"]["id"] for e in bf.enrich_pool_with_reels(pool, want)], ["2", "1"])
+        result = bf.enrich_pool_with_reels(
+            [], want, search_fn=lambda *a: [_itunes(1, "Love", "A"), _itunes(2, "Love Story", "A")])
+        self.assertEqual([e["item"]["id"] for e in result], ["2"])
+
     def test_unmatched_song_is_skipped(self):
         pool = [_entry("1", "Magnetic", "ILLIT", tw_rank=1)]
         result = bf.enrich_pool_with_reels(

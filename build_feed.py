@@ -956,6 +956,14 @@ def load_reels_candidates(
     return found[:limit]
 
 
+def _is_same_song(title: str, artist: str, other_titles, other_artists) -> bool:
+    """比對兩筆歌曲資料是否同曲：正規化曲名須完全相同且至少一位演出者相同（不用影片標題的子字串比對）。"""
+    if not set(title_variants(title)) & set(title_variants(*other_titles)):
+        return False
+    members = set(artist_member_keys(artist))
+    return any(members & set(artist_member_keys(a)) for a in other_artists)
+
+
 def enrich_pool_with_reels(pool: list[dict], reels: list[dict], search_fn=itunes_search_song) -> list[dict]:
     """將 Reels 歌曲移到或加到候選池最前面，確保排進當日 YouTube 查詢；本身不增加任何名次訊號。"""
     seen: dict[tuple, dict] = {}
@@ -969,9 +977,10 @@ def enrich_pool_with_reels(pool: list[dict], reels: list[dict], search_fn=itunes
         hit = next(
             (
                 e for e in pool
-                if _video_matches_song(
-                    title, artist, e["item"]["name"], e["item"]["artistName"],
-                    alt_titles=e.get("altTitles") or [], alt_artists=e.get("altArtists") or [],
+                if _is_same_song(
+                    title, artist,
+                    [e["item"]["name"], *(e.get("altTitles") or [])],
+                    [e["item"]["artistName"], *(e.get("altArtists") or [])],
                 )
             ),
             None,
@@ -983,13 +992,15 @@ def enrich_pool_with_reels(pool: list[dict], reels: list[dict], search_fn=itunes
                 rec = next(
                     (
                         r for r in results
-                        if _video_matches_song(title, artist, r.get("trackName") or "", r.get("artistName") or "")
+                        if _is_same_song(title, artist, [r.get("trackName") or ""], [r.get("artistName") or ""])
                     ),
                     None,
                 )
                 if rec is not None:
                     break
-            if rec is None:
+            if rec is not None:
+                print(f"Reels 候選歌對應：{title} — {artist} → {rec['trackName']} — {rec['artistName']}", flush=True)
+            else:
                 got = "；".join(f"{r.get('trackName')} — {r.get('artistName')}" for r in results[:5]) or "無"
                 print(f"Reels 候選歌在台灣 Apple Music 查無相符歌曲（略過）：{title} — {artist}｜搜尋結果：{got}", file=sys.stderr)
                 continue
