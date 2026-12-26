@@ -14,6 +14,9 @@
   2. YouTube Data API videos.list(chart=mostPopular, videoCategoryId=10, regionCode=TW)（每次 1 單位），
      將台灣當下熱門音樂影片匹配既有候選或經免金鑰 iTunes Search 反查擴大候選池，
      輸出「YouTube 台灣熱門」訊號。
+  3. reels_candidates.json：人工確認過歌名的 Instagram 舞蹈 Reels，只補候選歌，不產生名次訊號。
+     依 Reels 連結換算發布時間，最近 7 天計 1、第 8–14 天計 0.5、超過 14 天不計，取前 10 首優先查詢；
+     仍須有足夠的 YouTube 近 14 天舞蹈影片才會寫進 feed。
 - 舞蹈與 Shorts 熱度：
   1. YouTube Data API search.list（part=snippet, maxResults=50），近 14 天、地區 TW。
      以乾淨單分支查詢（歌名＋演出者＋dance）搭配每演出者第一輪查詢上限分散配額，
@@ -57,6 +60,10 @@ QUERY_MAX_RESULTS = 50
 MAX_POPULAR_RESULTS = 50
 MAX_POPULAR_LOOKUPS = 25
 YOUTUBE_MUSIC_CATEGORY_ID = "10"
+REELS_CANDIDATES_PATH = os.environ.get("REELS_CANDIDATES", "reels_candidates.json")
+MAX_REELS_CANDIDATES = 10
+REELS_FULL_WEIGHT_DAYS = 7
+REELS_HALF_WEIGHT = 0.5
 
 # 〔2026-11-26 使用者決定 D13〕舞蹈名次加權（只影響排程計算的 YouTube 舞蹈／Shorts 名次；videoCount 仍是實測影片數）。
 # 1. 韓文（K-pop）／日文（J-pop）舞曲：排序用影片數 ×1.20，上限 1.20（同時判定韓、日也不疊加）。
@@ -890,6 +897,125 @@ def enrich_pool_with_youtube_popular(
     return pool[:insert_at] + new_entries + pool[insert_at:]
 
 
+REEL_URL_RE = re.compile(r"^https://www\.instagram\.com/reel/([A-Za-z0-9_-]{11})/?$")
+REEL_CODE_ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_"
+INSTAGRAM_EPOCH_MS = 1_314_220_021_721
+
+
+def reel_published_at(url: str) -> dt.datetime | None:
+    """由 Reels 連結代碼換算發布時間（代碼即媒體 ID，高位元為毫秒時間），不必連線也不必人工填日期。"""
+    m = REEL_URL_RE.match(url) if isinstance(url, str) else None
+    if not m:
+        return None
+    media_id = 0
+    for ch in m.group(1):
+        media_id = media_id * 64 + REEL_CODE_ALPHABET.index(ch)
+    return dt.datetime.fromtimestamp(((media_id >> 23) + INSTAGRAM_EPOCH_MS) / 1000, dt.timezone.utc)
+
+
+def reel_recency_weight(published: dt.datetime | None, now: dt.datetime) -> float:
+    """近 14 天權重：最近 7 天計 1，第 8–14 天計 0.5，超過 14 天或時間在未來不計。"""
+    if published is None or published > now:
+        return 0.0
+    age = now - published
+    if age <= dt.timedelta(days=REELS_FULL_WEIGHT_DAYS):
+        return 1.0
+    return REELS_HALF_WEIGHT if age <= dt.timedelta(days=QUERY_WINDOW_DAYS) else 0.0
+
+
+def load_reels_candidates(
+    path: str | os.PathLike, now: dt.datetime, limit: int = MAX_REELS_CANDIDATES
+) -> list[dict]:
+    """讀取 Reels 歌單，依近 14 天權重總和排序取前 limit 首。檔案缺漏或格式不符只略過，不中斷每日排程。"""
+    try:
+        with open(path, encoding="utf-8") as f:
+            rows = json.load(f)
+    except FileNotFoundError:
+        return []
+    except (OSError, ValueError) as exc:
+        print(f"Reels 候選歌單讀取失敗（略過）：{exc}", file=sys.stderr)
+        return []
+    if not isinstance(rows, list):
+        print("Reels 候選歌單格式不符（略過）", file=sys.stderr)
+        return []
+    found = []
+    for row in rows:
+        title = row.get("title") if isinstance(row, dict) else None
+        artist = row.get("artist") if isinstance(row, dict) else None
+        reels = row.get("reels") if isinstance(row, dict) else None
+        if not (isinstance(title, str) and title.strip() and isinstance(artist, str) and artist.strip()
+                and isinstance(reels, list)):
+            print(f"Reels 候選歌單略過不完整的項目：{row}", file=sys.stderr)
+            continue
+        published = {t for u in reels if (t := reel_published_at(u)) is not None}
+        weight = sum(reel_recency_weight(t, now) for t in published)
+        if weight > 0:
+            found.append({"title": title.strip(), "artist": artist.strip(), "weight": weight})
+    found.sort(key=lambda c: -c["weight"])
+    return found[:limit]
+
+
+def enrich_pool_with_reels(pool: list[dict], reels: list[dict], search_fn=itunes_search_song) -> list[dict]:
+    """將 Reels 歌曲移到或加到候選池最前面，確保排進當日 YouTube 查詢；本身不增加任何名次訊號。"""
+    seen: dict[tuple, dict] = {}
+    for entry in pool:
+        for k in _dedup_keys(entry["item"], entry.get("altTitles") or [], entry.get("altArtists") or []):
+            seen[k] = entry
+
+    front: list[dict] = []
+    for cand in reels:
+        title, artist = cand["title"], cand["artist"]
+        hit = next(
+            (
+                e for e in pool
+                if _video_matches_song(
+                    title, artist, e["item"]["name"], e["item"]["artistName"],
+                    alt_titles=e.get("altTitles") or [], alt_artists=e.get("altArtists") or [],
+                )
+            ),
+            None,
+        )
+        if hit is None:
+            rec = next(
+                (
+                    r for r in search_fn(f"{title} {artist}", "tw", 5)
+                    if _video_matches_song(title, artist, r.get("trackName") or "", r.get("artistName") or "")
+                ),
+                None,
+            )
+            if rec is None:
+                print(f"Reels 候選歌在台灣 Apple Music 查無相符歌曲（略過）：{title} — {artist}", file=sys.stderr)
+                continue
+            item = {
+                "id": str(rec["trackId"]),
+                "name": rec["trackName"],
+                "artistName": rec["artistName"],
+                "artistId": str(rec.get("artistId") or ""),
+                "url": rec.get("trackViewUrl") or f"https://music.apple.com/tw/song/{rec['trackId']}",
+                "artworkUrl100": rec.get("artworkUrl100") or "",
+            }
+            alt_titles = list(dict.fromkeys((rec["trackName"], title)))
+            alt_artists = list(dict.fromkeys((rec["artistName"], artist)))
+            lookup = _dedup_keys(item, alt_titles, alt_artists, for_lookup=True)
+            hit = next((seen[k] for k in lookup if k in seen), None)
+            if hit is None:
+                hit = {
+                    "item": item,
+                    "storefront": "reels",
+                    "twRank": None,
+                    "krRank": None,
+                    "ytPopularRank": None,
+                    "altTitles": alt_titles,
+                    "altArtists": alt_artists,
+                    "genres": [rec["primaryGenreName"]] if rec.get("primaryGenreName") else [],
+                }
+                for k in _dedup_keys(item, alt_titles, alt_artists):
+                    seen[k] = hit
+        if not any(e is hit for e in front):
+            front.append(hit)
+    return front + [e for e in pool if not any(e is f for f in front)]
+
+
 def fetch_video_durations(video_ids: list[str], key: str) -> dict[str, int]:
     """批次查詢 YouTube videos.list(part=contentDetails) 取得每支影片秒數（每 50 支僅 1 單位）。"""
     unique_ids = [vid for vid in dict.fromkeys(video_ids) if vid]
@@ -1507,6 +1633,12 @@ def main(argv: list[str] | None = None):
                     f"YouTube 台灣熱門音樂：取得 {len(popular_items)} 支，對應 {matched_pop} 首（新增候選 {added} 首）",
                     flush=True,
                 )
+
+            reels = load_reels_candidates(REELS_CANDIDATES_PATH, now)
+            if reels:
+                before_len = len(pool)
+                pool = enrich_pool_with_reels(pool, reels)
+                print(f"Reels 候選歌：近 {QUERY_WINDOW_DAYS} 天 {len(reels)} 首（新增候選 {len(pool) - before_len} 首）", flush=True)
 
             for entry in select_query_entries(pool, max_queries):
                 it = entry["item"]
