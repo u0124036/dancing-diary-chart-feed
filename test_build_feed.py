@@ -10,6 +10,8 @@ from unittest.mock import patch
 
 import build_feed as bf
 
+bf.REELS_CANDIDATES_PATH = ""  # 測試不讀實際 Reels 歌單，避免連線查 iTunes
+
 
 def _apple_item(tid, name, artist, aid="", sf="tw"):
     return {
